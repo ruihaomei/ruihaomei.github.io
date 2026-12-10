@@ -1,0 +1,390 @@
+# en.yaml
+# English copy. zh.yaml must have exactly the same keys (scripts/check.mjs enforces it).
+# Numbers here must also appear in site.yaml `numbers`. Voice: plain, exact, first person, no virtue words.
+
+lang: en
+htmlLang: en
+
+common:
+  skip: Skip to content
+  menu: Menu
+  lang_switch: 中文
+  lang_switch_label: 阅读中文版
+  email: Email Ruihao
+  cv: Download CV
+  home: Home
+  lines_label: Lines
+  latest: Latest
+  footer_lede: Applied mathematics student at the University of Nottingham Ningbo China, class of 2027.
+  footer_cols:
+    main: Main line
+    branches: Branches
+    elsewhere: Elsewhere
+  legal: All work shown is my own unless a page says otherwise.
+  credits: Scene previews come from VibeSwitch; product names and logos are trademarks of their owners.
+  close_h: Write to me about research, roles or tools
+  close_line: Questions about a paper, an internship role or one of my tools are all welcome.
+  topics_label: Things I like to talk about
+  topics:
+    research: [ "When a model is good enough to trust", "Temporal and external validation", "Inverse problems in optical metrology" ]
+    hiring: [ "How I diagnose a sudden metric drop", "Getting a model adopted by a business team", "Shipping a model as a tool people run" ]
+    build: [ "How Aptuni keeps personal context private", "Designing plugins for Claude Code and Codex", "Reproducible research repositories" ]
+  lens_label: Read this page as
+  lenses: { research: Admissions, hiring: Hiring, build: Builders }
+  line_names:
+    research: Research
+    industry: Industry
+    people: People
+    lens: Lens
+    tools: Open source
+    aptuni: Aptuni
+  see_world:
+    research: See all research
+    industry: See the industry work
+    tools: See the tools
+    aptuni: See how Aptuni works
+    lens: See the photographs
+    people: Read about the teams
+  github: GitHub
+  orcid: ORCID
+  agensi: Agensi
+  cv_page: CV
+
+nav:
+  research: Research
+  industry: Industry
+  tools: Tools
+  aptuni: Aptuni
+  lens: Lens
+  people: People
+  research_menu:
+    group1: Projects
+    group2: Outputs
+    items:
+      - { label: Infrared thickness metrology, line: "Measurement, 2026", href: /research/#metrology }
+      - { label: CT-FFR prediction, line: "Radiology, under review", href: /research/#ctffr }
+      - { label: Two-hospital recurrence model, line: Granted patent, href: /research/#lumbar }
+      - { label: Earth–Moon logistics, line: "RESS, under review", href: /research/#logistics }
+    outputs:
+      - { label: Papers and patents, line: "Two published, two under review", href: /research/#outputs }
+      - { label: Download academic CV, line: "PDF, two pages", href: cv }
+    card_title: Paper published in Measurement
+    card_line: December 2026, first author
+
+meta:
+  home:
+    title: "Ruihao Mei: applied mathematics, models and open-source tools"
+    description: "Applied mathematics student at UNNC who builds statistical models for medicine, measurement and logistics, and open-source tools for AI agents."
+  research:
+    title: "Research: six applied statistics projects by Ruihao Mei"
+    description: "Infrared thickness metrology, CT-FFR prediction, a two-hospital recurrence model, Earth–Moon logistics and more, with papers, patents and code."
+  industry:
+    title: "Industry: data work at Dewu and Chery Huiyin, by Ruihao Mei"
+    description: "A satisfaction diagnosis cut from hours to minutes, a routing score, and a credit-risk model that went live after an A/B test."
+  tools:
+    title: "Open source: Claude Code and Codex tools by Ruihao Mei"
+    description: "VibeSwitch, Research Memory, the CT-FFR app and Notebook Ferry: open-source tools for AI agents and reproducible research."
+  aptuni:
+    title: "Aptuni: personal context for AI agents, by Ruihao Mei"
+    description: "Aptuni stores a personal profile in plain files on disk and gives each AI agent only the context slice a task needs, under Apache-2.0 on PyPI."
+  lens:
+    title: "Lens: photographs and a film festival, by Ruihao Mei"
+    description: "Photographs from an exchange year in Nottingham and Europe, and Her Vengeance, a film festival curated and built for a cinema module."
+  people:
+    title: "People: student leadership by Ruihao Mei at UNNC"
+    description: "HR director of the Youth Volunteer Association, lead of the FoSE recruitment ambassadors, and team lead in MCM and L'Oréal BRANDSTORM."
+  cv:
+    title: "CV: Ruihao Mei, applied mathematics, UNNC 2027"
+    description: "Download Ruihao Mei's two-page academic CV in English or Chinese, covering applied mathematics research at UNNC, internships, patents and open-source tools."
+  notfound:
+    title: "Page not found: Ruihao Mei"
+    description: "This page does not exist on Ruihao Mei's personal site; return to the home page to browse research, industry work, open-source tools and CV."
+
+home:
+  hero:
+    notice: Ruihao Mei · BSc Mathematics with Applied Mathematics, UNNC, class of 2027
+    h1: I build models you can check.
+    lead: "Statistical models for medicine, measurement and logistics, each tested where it could fail. Off the main line: open-source tools, industry data work, a volunteer team and a camera."
+    facts:
+      - { dt: GPA, dd: "3.99 / 4.0 (WES)" }
+      - { dt: Rank in major, dd: "2 of 100" }
+      - { dt: Exchange year, dd: "University of Nottingham, UK" }
+    photo_alt: Ruihao Mei in a white T-shirt holding a camera, against a grey studio backdrop
+    float_label: Latest
+  lines:
+    h2: My work as a line map. Research is the main line.
+    h2_muted: Each branch has its own page.
+    map_label: A line map of Ruihao Mei's work from 2023 to 2027, one line per area
+    stats:
+      - { value: "4", label: "first-author manuscripts, two published" }
+      - { value: "2", label: "granted invention patents, both in 2026" }
+      - { value: "3", label: registered software copyrights }
+      - { value: "6", label: research projects since 2025 }
+  research:
+    h2: Four research projects and how each was checked
+    cards:
+      - id: metrology
+        h3: Separates two sources of thickness error
+        p: On measured silicon carbide infrared spectra, the simple two-beam formula shifted thickness by 1.41–3.21 nm; modelling choices shifted it by 59.6 nm.
+        tag: Measurement, 2026 · first author
+      - id: ctffr
+        h3: Clears lesions the stenosis rule misses
+        p: Of 87 non-significant coronary lesions (CT-FFR above 0.80), the model correctly cleared 45. The ≥50% stenosis rule cleared none.
+        tag: Radiology, under review · first author
+      - id: lumbar
+        h3: Adapts a risk model to another hospital
+        p: I reweighted training patients using the second hospital's covariates only, never its outcomes, and kept 87.6% of the effective sample.
+        tag: Granted invention patent
+      - id: logistics
+        h3: Builds failure rates into Moon logistics
+        p: Across 432 scenarios, failures pushed the earliest completion for 100 million tonnes from 210–981 to 244–1,153 years.
+        tag: RESS, under review · first author
+    viz:
+      metrology: { a: Two-beam truncation, b: Modelling choices, unit: nm }
+      ctffr: { a: Cleared by the model, b: Cleared by the ≥50% rule }
+      lumbar: { a: Training hospital, b: Second hospital, c: Effective sample kept }
+      logistics: { a: Without failures, b: With failures, unit: years }
+  industry:
+    h2: Industry work that went live at two companies
+    p: At Dewu I turned a 3–4 hour satisfaction diagnosis into a workflow that runs in under 5 minutes. At Chery Huiyin a credit-risk model I helped build raised ROC-AUC from 0.69 to 0.82.
+    ui:
+      title: Frontline satisfaction
+      before: Before
+      after: After
+      rows:
+        - { k: Satisfaction, a: "72.0%", b: "58.6%" }
+        - { k: Routine diagnosis, a: "3–4 h", b: "under 5 min" }
+        - { k: First-contact resolution, a: Random routing, b: "+15% relative" }
+  tools:
+    h2: Open-source tools other people install
+    p: VibeSwitch, a Claude Code plugin for switching between 38 official animated scenes, was merged into buildwithClaude in November 2026. Type /vibe in the window to change the scene.
+    term:
+      title: Terminal
+      prompt: Type /vibe and press Enter
+      hint: "Try: /vibe, /vibe koi, ls, install"
+  aptuni:
+    h2: Aptuni, a personal context layer for AI agents
+    p: I built Aptuni so my agents stop asking who I am. It keeps my profile in plain files and gives each agent only the slice a task needs. Turn a module off and the agent never sees it.
+  lens:
+    h2: Photographs from an exchange year in the UK
+    p: I spent 2025–26 at the University of Nottingham and photographed Nottingham, Norway and the Alps. For a cinema module I also curated a film festival and built its website.
+    alts:
+      - Green aurora over a snowy hillside in Norway with a campfire below
+      - The clock tower of the Trent Building across the lake at the University of Nottingham
+  people:
+    h2: Leading a volunteer team and a recruitment programme
+    p: As HR director of the UNNC Youth Volunteer Association I replaced points deductions with commitments and feedback, and won co-curricular credit for volunteers. I also led FoSE's student recruitment ambassadors.
+  honours:
+    h2: Honours and awards
+    rows:
+      - { name: Baosteel Scholarship, detail: One of two recipients across the university, year: "2026" }
+      - { name: National Scholarship, detail: About 0.15% selection rate, year: "2024–25" }
+      - { name: MCM Finalist, detail: "Problem B, top 2% worldwide; team lead, the only Finalist team from UNNC", year: "2026" }
+      - { name: Provost's Scholarship for Academic Excellence, detail: "Top 5% of the school, two years running", year: "2024–26" }
+      - { name: Zhejiang Provincial Scholarship, detail: "About 1.5% selection rate at UNNC, two years running", year: "2024–26" }
+      - { name: Outstanding Student and Outstanding Student Leader, detail: "About 3% selection rate, two years running", year: "2024–26" }
+      - { name: Dean's Scholarship for Academic Excellence, detail: Top 10% of the school, year: "2023–24" }
+      - { name: L'Oréal BRANDSTORM 2026, detail: Mainland China top 200, year: "2026" }
+
+worlds:
+  research:
+    hero:
+      h1: Six projects in applied statistics
+      lead: Each project asks how far a model can be trusted. Is the approximation enough? Does it hold on later patients, or at another hospital? What changes when parts fail?
+      facts:
+        - { dt: Papers, dd: "2 published, 2 under review" }
+        - { dt: Patents, dd: "2 granted, 2026" }
+        - { dt: Supervisors, dd: "Dr Elsaid Zahran, Dr Jianlin Shao" }
+    chapters:
+      h2: Four main projects
+      steps:
+        - id: metrology
+          h3: Infrared thickness metrology
+          p: From the spectrum itself, I used the round-trip factor |q| across 12,960 simulated settings to diagnose when the simple two-beam thickness formula is adequate. Published in Measurement, first author.
+          alt: Scatter plots of two-beam thickness bias against lineshape finesse and against the round-trip factor
+        - id: ctffr
+          h3: CT-FFR prediction
+          p: A gradient-boosting model trained on 615 coronary lesions and tested on 183 later ones held its error at MAE 0.062 and 0.064. Under review at Radiology; released as an open-source app.
+          alt: The CT-FFR app showing one lesion's inputs, predicted CT-FFR and its SHAP explanation
+        - id: lumbar
+          h3: Recurrence after lumbar disc surgery
+          p: I trained a survival model on 1,001 patients at one hospital and tested it on 835 patients at another, where risk tiers separated with log-rank p < 0.001.
+          alt: Diagram of the two-hospital model from training data to risk tiers at 12, 24 and 36 months
+        - id: logistics
+          h3: Earth–Moon logistics
+          p: A linear programme schedules 100 million tonnes of cargo between rockets and a space elevator. Rockets carry at most 5.373% of the mass and cut up to 61 years.
+          alt: Line chart of the optimal space elevator mass share against project duration
+      lumbar_diagram: { a: "1,001 patients, hospital A", b: Domain classifier, c: Reweighted training, d: "12 months", e: "24 months", f: "36 months", g: "835 patients, hospital B" }
+    earlier:
+      h2: Two earlier projects
+      cards:
+        - h3: Predicts the severity of road crashes
+          p: Tested on 101,088 later crashes, a Bayesian network with an AutoGluon node reached 0.773 accuracy on killed or seriously injured cases, versus 0.350 for the ensemble alone.
+          tag: Road safety · Dr Elsaid Zahran
+          viz: { a: Ensemble alone, b: Hybrid network, unit: KSI accuracy }
+        - h3: Estimates stair age from surface wear
+          p: Archard's wear law, log-linear regression and mirrored Beta distributions estimate a stair's age and foot traffic. Measured stairs showed 60% ascending traffic.
+          tag: IEEE DAPIC 2025 · first and corresponding author
+          viz: { a: Ascending, b: Descending }
+    outputs:
+      h2: Papers, patents and code
+      groups:
+        - name: Published
+          rows:
+            - { name: "Model-adequacy-guided infrared reflectance thickness metrology", detail: "Measurement, Article 123283, 2026 · first author", href: doi_measurement, link: Read the paper }
+            - { name: "Research on stair age and usage patterns based on linear regression and maximum likelihood estimation", detail: "IEEE DAPIC 2025, pp. 857–863 · first and corresponding author", href: doi_dapic, link: Read the paper }
+        - name: Under review
+          rows:
+            - { name: Machine learning for CT-FFR prediction, detail: Radiology · first author }
+            - { name: Reliability-informed capacity planning for Earth–Moon logistics, detail: Reliability Engineering & System Safety · first author }
+        - name: Patents and code
+          rows:
+            - { name: Coronary FFR prediction with adaptive preprocessing and stacked ensembles, detail: "Granted invention patent ZL 2026 1 0721002.2 · second inventor" }
+            - { name: Lumbar disc recurrence risk with domain-shift correction, detail: "Granted invention patent ZL 2026 1 0750651.5 · second inventor" }
+            - { name: Reproducibility package for the Measurement paper, detail: "Zenodo, code and measured spectra", href: doi_zenodo, link: Get the package }
+            - { name: Three registered software copyrights, detail: Principal contributor on two }
+  industry:
+    hero:
+      h1: Data work in industry and a lab
+      lead: I join a team, find where its numbers disagree, and build the workflow or model that settles the question.
+      facts:
+        - { dt: Dewu, dd: "Jul–Aug 2026" }
+        - { dt: Chery Huiyin, dd: "Jul–Aug 2024" }
+        - { dt: CAS, dd: "Jul–Sep 2025" }
+    dewu:
+      h2: Dewu. A satisfaction drop, diagnosed in minutes.
+      steps:
+        - { h3: Agreed one definition, p: "Business, BI and data-warehouse teams each counted satisfaction differently. I aligned the KPI and rebuilt a 14-week baseline." }
+        - { h3: Separated mix from service, p: "Shift-share decomposition and permutation tests split the fall from 72.0% to 58.6% into case-mix change and real service change." }
+        - { h3: Flagged complaints early, p: "An XGBoost classifier flags cases likely to escalate; its SHAP drivers became monitoring signals." }
+        - { h3: Routed cases by skill, p: "A routing score matching case complexity to agent skill and workload raised first-contact resolution by 15% relative and satisfaction by 3.4 points in the pilot." }
+      router: { title: Routing score, a: Case complexity, b: Agent skill, c: Workload, d: Best-matched agent }
+    chery:
+      h2: A credit-risk model that went live after an A/B test
+      p: At Chery Huiyin Motor Finance I helped replace a rule-based system with XGBoost and a 0–10 customer risk scale. Out-of-sample ROC-AUC rose from 0.69 to 0.82, and SHAP explained each tier to the business team.
+      scale_label: Customer risk scale
+      scale_low: Low risk
+      scale_high: High risk
+      auc_label: Out-of-sample ROC-AUC
+      auc_rule: Rules
+      auc_model: XGBoost
+    lab:
+      h2: A literature dataset at the Chinese Academy of Sciences
+      p: At the Institute of Urban Environment I ran a PRISMA-guided review of antibiotic resistance genes in eastern rivers, built a traceable meta-analysis dataset and tested a graph neural network for upstream and downstream sites.
+      graph_label: River sampling sites as a graph, upstream to downstream
+  tools:
+    hero:
+      h1: Open-source tools for Claude Code and Codex
+      lead: Small tools I wrote for my own work and published. VibeSwitch changes the scene behind Claude Code. Research Memory keeps a research repository restartable.
+      facts:
+        - { dt: VibeSwitch, dd: "38 scenes, MIT" }
+        - { dt: Community, dd: buildwithClaude }
+        - { dt: Code, dd: github.com/ruihaomei }
+    vibeswitch:
+      h2: VibeSwitch, one command to change Claude Code's scene
+      p: "Type /vibe and a gallery of 38 official animated scenes opens beside the chat, with previews and per-project picks. buildwithClaude merged it in November 2026."
+      links: { site: See the VibeSwitch site, pr: Read the merged pull request }
+      alt: The VibeSwitch banner over a grid of animated scene previews
+    more:
+      h2: Three more tools
+      cards:
+        - h3: Keeps a research repo restartable
+          p: Research Memory gives Codex and Claude Code a small router, an experiment registry and freshness checks, so an old pipeline is never mistaken for the current one.
+          tag: Research Memory · Codex plugin
+          href: research_memory
+          link: See Research Memory
+        - h3: Runs a locked clinical model locally
+          p: The CT-FFR app checks the model's SHA-256 hash at start-up and reproduces 10 synthetic test cases bit for bit. No network calls, no patient data.
+          tag: CT-FFR app · MIT
+          href: ctffr_app
+          link: See the CT-FFR app
+          alt: Batch view of the CT-FFR app with predictions for several synthetic lesions
+        - h3: Moves ChatGPT projects into Gemini notebooks
+          p: Notebook Ferry is an agent skill with a verified pilot and a migration checklist you can reuse.
+          tag: Notebook Ferry · agent skill
+          href: notebook_ferry
+          link: See Notebook Ferry
+  aptuni:
+    hero:
+      h1: Aptuni, personal context for AI agents
+      lead: Aptuni stores my profile in plain files on disk and gives each agent the smallest slice a task needs. No extra API key, no database. Apache-2.0, beta.
+      facts:
+        - { dt: Install, dd: uv tool install aptuni }
+        - { dt: Works with, dd: "Claude Code, Codex" }
+        - { dt: Licence, dd: Apache-2.0 }
+      card: { title: Context for this task, task: "Task: plan a statistics study sprint", src: Source }
+    why:
+      h2: Why I built it
+      p: I wanted my agents to teach me with my real background, from my MarginNote mind maps and application files, without re-explaining myself every session. The profile I wrote for myself became a module system others can use.
+      graph: { root: Profile Vault, a: Knowledge, b: Experience, c: Preferences, d: Memory, e: Evidence }
+    switches:
+      h2: Your switches decide what an agent sees.
+      h2_muted: Turn a module off and it is hidden, never deleted.
+      modules:
+        - { id: knowledge, label: Knowledge, line: "Linear models, survival analysis, Markov chains (studied)" }
+        - { id: experience, label: Experience, line: "CT-FFR temporal validation; two-hospital reweighting" }
+        - { id: preferences, label: Preferences, line: "Explain top-down; one worked example, then a fresh problem" }
+      empty: Every module is off. The agent receives no personal context.
+      card_title: What the agent receives
+    principles:
+      h2: Four rules Aptuni keeps
+      cards:
+        - { h3: Gives the smallest useful context, p: "Each agent receives only the context slice required for the current task." }
+        - { h3: Keeps your files yours, p: "The Profile Vault is plain JSONL and Markdown on your disk. Indexes can be rebuilt." }
+        - { h3: Requires evidence for every claim, p: "A document that mentions XGBoost counts as exposure, not expertise. Every claim keeps its source." }
+        - { h3: Asks you before it writes, p: "You confirm the setup plan yourself with one typed command. An agent cannot approve access for you." }
+      sprint: { title: Top-Down Study Sprint, p: "My study skill on Agensi: one learning goal becomes a timed practice sprint.", link: See it on Agensi, pypi: See Aptuni on PyPI }
+  lens:
+    hero:
+      h1: Photographs of an exchange year
+      lead: I studied in Nottingham in 2025–26 and photographed Norway at New Year and the Swiss Alps. Every photograph here is my own.
+      alt: Green aurora over a snowy hillside in Norway with a campfire burning below
+    gallery:
+      h2: Nottingham, Norway and the Alps
+      hint: Move the pointer over the wall and the light follows it.
+      photos:
+        - { src: lens-alps, alt: Snow-covered peaks of the Swiss Alps under heavy cloud }
+        - { src: lens-church, alt: A Gothic stone church in Nottingham under a pale sky }
+        - { src: lens-clock, alt: The clock tower of the Trent Building across the lake on the University of Nottingham campus }
+        - { src: lens-nordic, alt: A snowy Nordic town at dusk with lit windows }
+        - { src: lens-newton, alt: The apple tree linked to Isaac Newton's story outside an old stone college }
+        - { src: lens-goosefair, alt: A Ferris wheel at Nottingham's Goose Fair with a yellow ticket held up in front }
+        - { src: lens-path, alt: Tall trees over a woodland path on the University of Nottingham campus }
+        - { src: lens-square, alt: A campus building above a square of fountains at the University of Nottingham }
+    film:
+      h2: Her Vengeance, a film festival I curated and built
+      p: "For a cinema module I chose five films about women who take revenge on screen, from Ai Nu (1972) to Promising Young Woman (2020), and built the festival's website: a scroll story, a projector-light cursor and ember particles."
+      link: Visit the festival site
+      alt: The Her Vengeance festival website with its red title over dark film stills
+  people:
+    hero:
+      h1: Student leadership at UNNC
+      lead: Between 2024 and 2026 I directed HR for the volunteer association, ran the faculty's recruitment ambassadors and a panda field team, and led two competition teams.
+      facts:
+        - { dt: Volunteers, dd: "HR director, 2024–25" }
+        - { dt: Recruitment, dd: "Programme lead, 2024–25" }
+        - { dt: Field team, dd: "Track leader, Ya'an, 2024" }
+    reform:
+      h2: From points deductions to commitments
+      p: "The Youth Volunteer Association serves elderly care, disability support, hospitals and animal rescue. Its old system kept order by deducting points. I replaced it with commitments, feedback and recognition, and negotiated co-curricular credit with the university."
+      flip: { before: Before, after: After, button: See the new system, back: See the old system }
+      old: [ "Points deducted for missed duties", "Deductions as the main feedback", "Volunteer hours not formally recorded" ]
+      new: [ "Explicit commitments from each volunteer", "Timely feedback and recognition", "Activities counted as co-curricular credit" ]
+    teams:
+      h2: Three teams I led
+      cards:
+        - { h3: Led the FoSE recruitment ambassadors, p: "Recruited, scheduled and trained student ambassadors for the Faculty of Science and Engineering, and coordinated their work with the faculty.", tag: "Programme lead · 2024–25" }
+        - { h3: Ran an eight-day panda field team, p: "Handled recruitment, interviews and training, then led 8 days of panda behaviour and health recording in Ya'an, Sichuan.", tag: "Track leader · summer 2024" }
+        - { h3: Led UNNC's only MCM Finalist team, p: "Finalist on Problem B in 2026, top 2% worldwide. I also led a team to the Mainland China top 200 in L'Oréal BRANDSTORM 2026.", tag: "Team lead · 2026" }
+
+cv:
+  h1: Ruihao Mei, curriculum vitae
+  lead: A two-page web edition without private contact details. Email me for the full version.
+  files:
+    - { label: Download academic CV, detail: "English, PDF", href: academic }
+    - { label: Download Chinese CV, detail: "中文, PDF", href: academic_zh }
+
+notfound:
+  h1: This page does not exist
+  lead: The link may be old. The home page has every line.
+  button: Go to the home page

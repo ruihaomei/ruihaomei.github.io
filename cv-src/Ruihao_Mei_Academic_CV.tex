@@ -1,0 +1,198 @@
+
+\documentclass[10pt,a4paper]{article}
+\usepackage[left=1.36cm,right=1.36cm,top=0.92cm,bottom=0.96cm,footskip=0.45cm]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+\setmainfont{texgyrepagella-regular.otf}[
+  BoldFont=texgyrepagella-bold.otf,
+  ItalicFont=texgyrepagella-italic.otf,
+  BoldItalicFont=texgyrepagella-bolditalic.otf,
+  Ligatures=TeX,
+  Numbers=Lining
+]
+\newfontfamily\sffam{texgyreheros-regular.otf}[
+  BoldFont=texgyreheros-bold.otf,
+  ItalicFont=texgyreheros-italic.otf,
+  BoldItalicFont=texgyreheros-bolditalic.otf,
+  Ligatures=TeX
+]
+\setCJKmainfont{Songti SC}[BoldFont={Songti SC Bold}]
+\setCJKsansfont{Hiragino Sans GB}[UprightFont={Hiragino Sans GB W3},BoldFont={Hiragino Sans GB W6}]
+\newCJKfontfamily\cjksf{Hiragino Sans GB}[UprightFont={Hiragino Sans GB W3},BoldFont={Hiragino Sans GB W6}]
+
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt minus 0.1pt
+
+\definecolor{ink}{HTML}{14212E}
+\definecolor{accent}{HTML}{123B5E}
+\definecolor{muted}{HTML}{4F5E6B}
+\definecolor{rulec}{HTML}{C4D0DA}
+\definecolor{band}{HTML}{F1F5F8}
+\color{ink}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\raggedright
+
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\color{muted}\sffam\cjksf\fontsize{7.2}{8}\selectfont Ruihao Mei · Curriculum Vitae (General Academic)}
+\fancyfoot[R]{\color{muted}\sffam\cjksf\fontsize{7.2}{8}\selectfont Page \thepage\ of 2}
+
+\newcommand{\cvsection}[1]{%
+  \vspace{5.5pt}%
+  \needspace{3\baselineskip}%
+  {\sffam\cjksf\bfseries\fontsize{9.2}{9.2}\selectfont\color{accent}#1}\par
+  \vspace{1.6pt}{\color{accent}\hrule height 0.75pt}\vspace{2.6pt}%
+}
+
+\newcommand{\cventry}[2]{%
+  \needspace{3\baselineskip}%
+  \noindent{\sffam\cjksf\bfseries\fontsize{9.15}{10.8}\selectfont\color{ink}#1}\hfill
+  {\sffam\cjksf\fontsize{8.0}{10.8}\selectfont\color{muted}#2}\par\vspace{0.8pt}%
+}
+
+\newcommand{\cvsub}[2]{%
+  \noindent{\sffam\cjksf\fontsize{8.1}{9.6}\selectfont\color{muted}#1}\hfill
+  {\sffam\cjksf\bfseries\fontsize{8.1}{9.6}\selectfont\color{accent}#2}\par\vspace{1.1pt}%
+}
+
+\newcommand{\kvrow}[2]{%
+  \begingroup\setlength{\hangindent}{3.35cm}\setlength{\hangafter}{1}%
+  \noindent\makebox[3.35cm][l]{\sffam\cjksf\bfseries\fontsize{8.25}{11.2}\selectfont\color{accent}#1}%
+  #2\par\endgroup\vspace{1.9pt}%
+}
+
+\newcommand{\statcard}[2]{%
+  \begin{minipage}[t]{0.242\linewidth}\centering
+  {\sffam\cjksf\bfseries\fontsize{9.5}{11.2}\selectfont\color{accent}#1}\\[2pt]
+  {\sffam\cjksf\fontsize{7.0}{8.6}\selectfont\color{muted}#2}%
+  \end{minipage}%
+}
+
+\newcommand{\publine}[3]{%
+  \needspace{2\baselineskip}%
+  \begingroup\setlength{\hangindent}{0.60cm}\setlength{\hangafter}{1}%
+  \noindent\hbox to 0.60cm{\sffam\cjksf\bfseries\fontsize{8.0}{11.2}\selectfont\color{accent}[#1]\hfil}%
+  #2\ {\sffam\cjksf\bfseries\fontsize{7.7}{11.2}\selectfont\color{accent}#3}\par
+  \endgroup\vspace{1.8pt}%
+}
+
+\setlist[itemize]{
+  leftmargin=10.5pt,
+  labelsep=4.5pt,
+  itemsep=0.9pt,
+  topsep=1.25pt,
+  parsep=0pt,
+  partopsep=0pt,
+  label=\textcolor{accent}{\rule[0.24em]{0.26em}{0.26em}}
+}
+
+\begin{document}
+\fontsize{9.15}{11.2}\selectfont
+{\sffam\bfseries\fontsize{20}{22}\selectfont\color{ink}Ruihao Mei}\par\vspace{3pt}
+{\sffam\fontsize{8.8}{10.8}\selectfont\color{accent}BSc (Hons) Mathematics with Applied Mathematics, UNNC (Class of 2027) · Academic Curriculum Vitae}\par\vspace{3.5pt}
+{\sffam\fontsize{8.2}{10.0}\selectfont\color{ink}\href{mailto:RuihaoMei2027@126.com}{RuihaoMei2027@126.com}\ \textcolor{rulec}{\textbar}\ \href{https://github.com/ruihaomei}{github.com/ruihaomei}\ \textcolor{rulec}{\textbar}\ \href{https://orcid.org/0009-0002-8693-3380}{ORCID: 0009-0002-8693-3380}}\par\vspace{5pt}
+\noindent\colorbox{band}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep}\vspace{3.8pt}\statcard{3.99 / 4.0}{WES Verified GPA\\Rank 2/100 · UK Exchange}\hfill\statcard{2 Published · 2 In Review}{Measurement (1st) · IEEE\\Radiology \& RESS (1st)}\hfill\statcard{Baosteel · National · MCM}{2/Univ · \textasciitilde{}0.15\% Rate\\MCM Finalist (Top 2\%)}\hfill\statcard{2 Patents · 3 Software}{2 Granted CN Inventions\\MIT Open-Source App}\vspace{3.8pt}\end{minipage}}\par
+\cvsection{EDUCATION}
+\cventry{The University of Nottingham Ningbo China (UNNC)}{Sep 2023 -- Jul 2027}
+\cvsub{BSc (Hons) Mathematics with Applied Mathematics --- School of Mathematical Sciences}{Ningbo, China}
+\kvrow{Academic Standing}{GPA: \textbf{3.99/4.0} (WES); Rank in major: \textbf{2/100} (2025--26), 3/135 (2024--25); Exchange year at the University of Nottingham, UK (Sep 2025 -- Jun 2026)}
+\kvrow{Core Modules}{Markov Chains (100), Complex Analysis (98), Scientific Computation (95), Applied Mathematics (94)}
+\cvsection{HONOURS \& AWARDS}
+\noindent\begin{tabularx}{\linewidth}{@{}X@{\hspace{8pt}}X@{}}
+\textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}\textbf{Baosteel Scholarship (1 of 2 university-wide)}\ \mbox{\textcolor{muted}{\sffam\fontsize{7.5}{8}\selectfont(2026)}} & \textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}Zhejiang Provincial Scholarship (\textasciitilde{}1.5\%, 2 yrs)\ \mbox{\textcolor{muted}{\sffam\fontsize{7.5}{8}\selectfont(2024--2026)}}\\[1.5pt]
+\textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}\textbf{National Scholarship (\textasciitilde{}0.15\% selection rate)}\ \mbox{\textcolor{muted}{\sffam\fontsize{7.5}{8}\selectfont(2024--2025)}} & \textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}UNNC Outstanding Student \& Leader (\textasciitilde{}3\%, 2 yrs)\ \mbox{\textcolor{muted}{\sffam\fontsize{7.5}{8}\selectfont(2024--2026)}}\\[1.5pt]
+\textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}\textbf{MCM Finalist, Problem B (Top 2\% globally)}\ \mbox{\textcolor{muted}{\sffam\fontsize{7.5}{8}\selectfont(2026)}} & \textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}Dean's Scholarship for Excellence (Top 10\%)\ \mbox{\textcolor{muted}{\sffam\fontsize{7.5}{8}\selectfont(2023--2024)}}\\[1.5pt]
+\textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}Provost's Scholarship (Top 5\% in School, 2 yrs)\ \mbox{\textcolor{muted}{\sffam\fontsize{7.5}{8}\selectfont(2024--2026)}} & \textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}L'Oréal BRANDSTORM 2026 (Mainland China Top 200)\ \mbox{\textcolor{muted}{\sffam\fontsize{7.5}{8}\selectfont(2026)}}\\[1.5pt]
+\end{tabularx}\par
+\cvsection{PUBLICATIONS \& MANUSCRIPTS}
+\publine{1}{\textbf{Mei, R.} et al. (2026). Model-adequacy-guided infrared reflectance thickness metrology: Separating two-beam truncation error, model-choice sensitivity, and conditional uncertainty. \textit{Measurement}, Article 123283. doi: 10.1016/j.measurement.2026.123283}{[Published · First Author] }
+\publine{2}{\textbf{Mei, R.}, Xiang, C., \& Hu, Y. (2025). Research on stair age and usage patterns based on linear regression and maximum likelihood estimation. \textit{2025 IEEE DAPIC}, pp. 857--863. doi: 10.1109/DAPIC66097.2025.00161}{[Published · First \& Corresponding] }
+\publine{3}{Machine Learning for CT-FFR Prediction. \textit{Radiology}.}{[First Author · Under Review] }
+\publine{4}{Reliability-Informed Capacity Planning for Earth--Moon Logistics. \textit{Reliability Engineering \& System Safety}.}{[First Author · Under Review] }
+\cvsection{RESEARCH EXPERIENCE}
+\cventry{Model-Adequacy Diagnostics for Infrared Thickness Metrology}{Aug 2025 -- Sep 2026}
+\cvsub{School of Mathematical Sciences, UNNC · Research Intern | Supervisor: Dr. Elsaid Zahran}{First Author · Measurement}
+\begin{itemize}
+\item Developed a model-adequacy-guided method that determines when the two-beam approximation suffices, separates truncation error from model-choice sensitivity, and quantifies conditional uncertainty without an independent thickness reference.
+\item Built Airy and transfer-matrix forward models for inverse thickness estimation, calibrating the round-trip factor $|q|$ as an adequacy diagnostic across \textbf{12,960} fixed-seed synthetic parameter combinations.
+\item Designed multi-angle joint fitting enforcing thickness invariance across incidence angles; on experimental SiC spectra, two-beam truncation shifted thickness by \textbf{1.41--3.21 nm} versus a \textbf{59.6 nm} spread across modelling choices.
+\end{itemize}
+\vspace{2.6pt}
+\cventry{Machine Learning for CT-FFR Prediction}{Aug 2025 -- Aug 2026}
+\cvsub{Dept. of Scientific Research, Zhejiang Hospital · Research Intern | Supervisor: Dr. Jianlin Shao}{First Author · Radiology (Under Review)}
+\begin{itemize}
+\item Led model development and temporal validation across 615 development and 183 temporally independent validation lesions using patient-grouped resampling and leakage-safe preprocessing.
+\item Benchmarked six regression models and selected histogram-based gradient boosting with stable MAE across cohorts (\textbf{0.062 vs. 0.064}); adding CCTA anatomic and plaque features raised AUC from \textbf{0.592 (clinical-only) to 0.769}.
+\item Correctly cleared \textbf{45/87 (51.7\%)} non-significant lesions (CT-FFR > 0.80) versus none under the $\ge$50\% stenosis rule; released the end-to-end MIT-licensed application (github.com/ruihaomei/ctffr-app).
+\end{itemize}
+\vspace{2.6pt}
+\cventry{Reliability-Informed Capacity Planning for Earth--Moon Logistics}{Mar 2026 -- Aug 2026}
+\cvsub{School of Science and Engineering, UNNC · Research Intern | Supervisor: Dr. Elsaid Zahran}{First Author · RESS (Under Review)}
+\begin{itemize}
+\item Formulated a linear programme minimising completion time to deliver 100 million tonnes to the Moon via rockets and a space elevator, incorporating net landed payload and 12--15 launch windows per delivery.
+\item Derived analytical upper and lower bounds on each channel's mass share from capacity limits and failure rates alone, rendering allocation bounds independent of assumed unit-cost curves.
+\item Demonstrated across \textbf{432 scenarios} that failure rates extend earliest completion from 210--981 to 244--1,153 years with stable channel split, while rockets carrying \textbf{$\le$5.373\%} of mass cut the elevator-only timeline by \textbf{up to 61 years}.
+\end{itemize}
+\vspace{2.6pt}
+\cventry{Cross-Centre Survival Prediction of Postoperative Lumbar Disc Herniation Recurrence}{Sep 2025 -- Aug 2026}
+\cvsub{Dept. of Scientific Research, Zhejiang Hospital · Research Intern | Supervisor: Dr. Jianlin Shao}{Granted CN Invention Patent}
+\begin{itemize}
+\item Modelled postoperative recurrence as a right-censored survival task across two hospitals (1,001 training, 835 external cases), ensembling gradient-boosting Cox and random survival forest with separate 12-, 24-, and 36-month weights.
+\item Trained a domain classifier to quantify cross-hospital covariate shift and reweighted training cases using target-hospital covariates only (never outcomes), retaining \textbf{87.6\%} effective sample size.
+\item Stratified patients into low-, medium-, and high-risk tiers via out-of-fold score tertiles, achieving clear recurrence-free survival separation on external validation (log-rank \textbf{$p < 0.001$}).
+\end{itemize}
+\vspace{2.6pt}
+\cventry{Hybrid Bayesian Network for Road Safety Risk Assessment}{Jul 2025 -- May 2026}
+\cvsub{School of Science and Engineering, UNNC · Research Intern | Supervisor: Dr. Elsaid Zahran}{Research Project}
+\begin{itemize}
+\item Coupled a Bayesian network with AutoGluon by replacing the severity node's conditional probability table with calibrated, Dirichlet-smoothed ensemble posteriors while preserving evidence propagation, sensitivity analysis, and scenario inference.
+\item Constructed a five-level accident-context rarity measure from the joint empirical distribution of 14 contextual variables, raising held-out 2021 accuracy from \textbf{61.4\% to 88.1\%}.
+\item Validated on a temporal holdout of 101,088 accidents, improving severity macro-AUC from \textbf{0.507 to 0.601} and achieving \textbf{0.773} accuracy on KSI cases versus 0.350 for the standalone ensemble.
+\end{itemize}
+\vspace{2.6pt}
+\cventry{Non-Destructive Estimation of Stair Age and Usage Patterns from Surface Wear}{Jan 2025 -- Mar 2025}
+\cvsub{School of Science and Engineering, UNNC · Research Intern}{First \& Corresponding · IEEE DAPIC}
+\begin{itemize}
+\item Developed a non-destructive method to infer stair age and historical ascending/descending traffic ratio from surface wear alone, combining Archard's wear law, log-linear regression, and Delta-method uncertainty propagation.
+\item Fitted mirrored Beta distributions via maximum likelihood and mixture grid-search optimisation, validating on controlled data and estimating \textbf{60\%} ascending traffic on real stair-wear measurements.
+\end{itemize}
+\cvsection{PATENTS, REGISTERED SOFTWARE \& OPEN SOURCE}
+\begin{itemize}
+\item \textbf{Granted CN Invention Patents (2, Aug 2026; Second Inventor, Assignee: Zhejiang Hospital)}: Method and Apparatus for Coronary Fractional Flow Reserve Prediction Based on Adaptive Preprocessing and Stacked Ensemble Learning (ZL 2026 1 0721002.2); System for Predicting Postoperative Recurrence Risk of Lumbar Disc Herniation Based on Domain-Shift Correction (ZL 2026 1 0750651.5).
+\item \textbf{Registered Software Copyrights \& Open Source}: Named on 3 registered software copyrights in China (2025--2026; principal contributor on 2); released MIT-licensed end-to-end CT-FFR prediction application (github.com/ruihaomei/ctffr-app).
+\end{itemize}
+\cvsection{PROFESSIONAL \& RESEARCH ASSISTANT EXPERIENCE}
+\cventry{Shanghai Dewu Information Group Co., Ltd. --- Data Analyst Intern}{Jul 2026 -- Aug 2026}
+\begin{itemize}
+\item Built an automated SQL workflow diagnosing a frontline satisfaction drop (72.0\% $\rightarrow$ 58.6\%), aligning KPI definitions across business, BI, and data-warehouse teams and cutting routine analysis from 3--4 hours to \textbf{under 5 minutes}; applied shift-share decomposition and permutation tests to separate service changes from case-mix shifts.
+\item Trained a multi-source XGBoost classifier flagging escalation-risk cases with SHAP drivers turned into monitoring signals; replaced random assignment with a multi-objective routing score, raising pilot first-contact resolution by \textbf{15\% (relative)} and satisfaction by \textbf{3.4 pp}.
+\end{itemize}
+\vspace{2.6pt}
+\cventry{Institute of Urban Environment, Chinese Academy of Sciences --- Research Assistant Intern}{Jul 2025 -- Sep 2025}
+\begin{itemize}
+\item Conducted a PRISMA-guided review of antibiotic resistance genes (ARGs) in eastern Chinese rivers, auditing study targets, sampling sites, and reported concentrations to build a traceable meta-analysis dataset and identify spatial, measurement, and hydrological-connectivity gaps.
+\item Proposed a graph neural network (GNN) approach to model upstream--downstream site relationships and tested feasibility via exploratory analysis, feature construction, and small-scale experiments.
+\end{itemize}
+\vspace{2.6pt}
+\cventry{Chery Huiyin Motor Finance Service --- Data Analyst Intern}{Jul 2024 -- Aug 2024}
+\begin{itemize}
+\item Helped redesign a rule-based credit-risk system with XGBoost into a 0--10 customer risk segmentation framework; built a reproducible SQL/Python pipeline (validation, preprocessing, feature engineering, CV, tuning) raising out-of-sample ROC-AUC from \textbf{0.69 to 0.82} and interpreted key risk drivers via SHAP and permutation importance.
+\end{itemize}
+\cvsection{SKILLS \& LANGUAGES}
+\kvrow{Programming \& Tools}{Proficient in Python (NumPy, pandas, SciPy, scikit-learn, statsmodels, XGBoost, Matplotlib), R, MATLAB, SQL, Git/GitHub, \LaTeX{}, Tableau, Excel/VBA, Claude Code, OpenCode, and Codex}
+\kvrow{Statistics \& ML}{Regression, tree-based \& ensemble learning (Random Forest, XGBoost, CatBoost, stacking), clustering, Bayesian modelling, survival analysis, causal inference, domain adaptation}
+\kvrow{Languages}{English (fluent), Mandarin}
+\end{document}

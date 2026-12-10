@@ -1,0 +1,208 @@
+{
+ "portrait": {
+  "w": 1600,
+  "h": 2000,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "src": "assets-src/photos/portrait-final.png"
+ },
+ "lens-aurora": {
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   800,
+   1440,
+   2560
+  ],
+  "src": "assets-src/lens/aurora-2560.png"
+ },
+ "lens-alps": {
+  "w": 1024,
+  "h": 768,
+  "widths": [
+   640,
+   1024
+  ],
+  "src": "assets-src/lens/alps.jpg"
+ },
+ "lens-church": {
+  "w": 768,
+  "h": 1024,
+  "widths": [
+   480,
+   768
+  ],
+  "src": "assets-src/lens/castle.jpg"
+ },
+ "lens-clock": {
+  "w": 1642,
+  "h": 1054,
+  "widths": [
+   640,
+   1280,
+   1642
+  ],
+  "src": "assets-src/lens/clock.png"
+ },
+ "lens-nordic": {
+  "w": 1086,
+  "h": 724,
+  "widths": [
+   640,
+   1086
+  ],
+  "src": "assets-src/lens/nordic.jpg"
+ },
+ "lens-newton": {
+  "w": 768,
+  "h": 1024,
+  "widths": [
+   480,
+   768
+  ],
+  "src": "assets-src/lens/newton.jpg"
+ },
+ "lens-goosefair": {
+  "w": 3024,
+  "h": 4032,
+  "widths": [
+   640,
+   1280,
+   2048
+  ],
+  "src": "assets-src/lens/goosefair.jpg"
+ },
+ "lens-path": {
+  "w": 768,
+  "h": 1024,
+  "widths": [
+   480,
+   768
+  ],
+  "src": "assets-src/lens/path.jpg"
+ },
+ "lens-square": {
+  "w": 1024,
+  "h": 768,
+  "widths": [
+   640,
+   1024
+  ],
+  "src": "assets-src/lens/pd.jpg"
+ },
+ "fig-sic-finesse": {
+  "w": 2200,
+  "h": 880,
+  "widths": [
+   800,
+   1400,
+   2200
+  ],
+  "src": "assets-src/research/sic-finesse-bias.png"
+ },
+ "fig-lunar-fraction": {
+  "w": 2357,
+  "h": 1451,
+  "widths": [
+   800,
+   1400,
+   2357
+  ],
+  "src": "assets-src/research/lunar-elevator-fraction.png"
+ },
+ "shot-ctffr-single": {
+  "w": 1440,
+  "h": 1100,
+  "widths": [
+   720,
+   1440
+  ],
+  "src": "assets-src/projects/ctffr-single.png"
+ },
+ "shot-ctffr-batch": {
+  "w": 1440,
+  "h": 1200,
+  "widths": [
+   720,
+   1440
+  ],
+  "src": "assets-src/projects/ctffr-batch.png"
+ },
+ "shot-vibeswitch": {
+  "w": 1280,
+  "h": 640,
+  "widths": [
+   640,
+   1280
+  ],
+  "src": "assets-src/projects/vibeswitch-hero.png"
+ },
+ "shot-hervengeance": {
+  "w": 1440,
+  "h": 900,
+  "widths": [
+   720,
+   1440
+  ],
+  "src": "assets-src/projects/her-vengeance.png"
+ },
+ "vibe-aurora": {
+  "w": 800,
+  "h": 450,
+  "widths": [
+   800
+  ],
+  "src": "assets-src/projects/vibe-aurora.webp"
+ },
+ "vibe-departure-board": {
+  "w": 800,
+  "h": 450,
+  "widths": [
+   800
+  ],
+  "src": "assets-src/projects/vibe-departure-board.webp"
+ },
+ "vibe-halftone-dawn": {
+  "w": 800,
+  "h": 450,
+  "widths": [
+   800
+  ],
+  "src": "assets-src/projects/vibe-halftone-dawn.webp"
+ },
+ "vibe-honu-lagoon": {
+  "w": 800,
+  "h": 450,
+  "widths": [
+   800
+  ],
+  "src": "assets-src/projects/vibe-honu-lagoon.webp"
+ },
+ "vibe-koi-mosaic": {
+  "w": 800,
+  "h": 450,
+  "widths": [
+   800
+  ],
+  "src": "assets-src/projects/vibe-koi-mosaic.webp"
+ },
+ "vibe-night-reef": {
+  "w": 800,
+  "h": 450,
+  "widths": [
+   800
+  ],
+  "src": "assets-src/projects/vibe-night-reef.webp"
+ },
+ "vibe-paper-garden": {
+  "w": 800,
+  "h": 450,
+  "widths": [
+   800
+  ],
+  "src": "assets-src/projects/vibe-paper-garden.webp"
+ }
+}

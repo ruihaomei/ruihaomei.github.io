@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+.taste-skill/chrome-*/
+.taste-skill/gate/
+.taste-skill/codex/
+shots/
+*.log
+.taste-skill/*.png
+.taste-skill/css-*.txt
+writer/tickets/*.json
+writer/tickets/*_stderr.txt
+writer/bootstrap_reply.json
+writer/bootstrap_stderr.txt

@@ -1,0 +1,14 @@
+:root {
+  --p-bg: #0b0a0a; --p-surface: #141212; --p-ink: #efe7da; --p-muted: #86817a;
+  --p-accent: #e5484d; --p-accent-ink: #0b0a0a; --p-action: #e5484d; --p-action-ink: #0b0a0a;
+  --p-inv-bg: #efe7da; --p-inv-surface: #dcd5c9; --p-inv-ink: #0b0a0a; --p-inv-muted: #56534f;
+  --p-inv-accent: #e5484d; --p-inv-accent-ink: #0b0a0a; --p-inv-action: #e5484d; --p-inv-action-ink: #0b0a0a;
+  --font-display: "Instrument Sans", system-ui, sans-serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: -0.028em;
+  --display-tracking-xl: -0.036em;
+  --display-stretch: 96%;
+  --ly-scale: 1.04;
+}

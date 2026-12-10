@@ -1,0 +1,25 @@
+{
+ "palettes": [
+  "lunar-grey-bronze"
+ ],
+ "types": [
+  "instrument"
+ ],
+ "dealt": [
+  "instrument",
+  "gabarito",
+  "onest"
+ ],
+ "moments": [
+  {
+   "id": "counter-rolls",
+   "at": "2026-12-10T16:20:32.517Z",
+   "seed": "40170879"
+  },
+  {
+   "id": "liquid-hover",
+   "at": "2026-12-10T16:20:32.517Z",
+   "seed": "40170879"
+  }
+ ]
+}

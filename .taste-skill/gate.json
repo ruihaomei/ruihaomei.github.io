@@ -1,0 +1,420 @@
+{
+ "start": "2026-12-10T16:19:56.903Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-10T17:06:45.325Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 38,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-10T17:56:43.966Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 12,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-10T18:30:13.486Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 2,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "dist/index.html",
+  "url": null,
+  "root": "dist",
+  "kind": "software",
+  "category": "applied mathematics researcher who builds open-source AI tools",
+  "primary": "Email Ruihao",
+  "rounds": 3,
+  "start": "2026-12-10T16:19:56.903Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "8ca380ba6da9c1fd:d1818f8d",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "8ca380ba6da9c1fd",
+ "page": "dist/index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "copy-headings",
+    "where": "div.group:nth-of-type(1) > div.grid > a.card.card--open:nth-of-type(2) > h3 \"Clears lesions the stenosis rule misses\"",
+    "msg": "\"Clears lesions the stenosis rule misses\" names no product, part, place or section (7 headings like it; at most one brand line per page) (and 6 more like it: \"Adapts a risk model to a\", \"Aptuni, a personal conte\", \"From points deductions t\", \"Led the FoSE recruitment\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "div.group:nth-of-type(1) > div.grid > a.card.card--open:nth-of-type(2) > h3 \"Clears lesions the stenosis rule misses\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#aptuni section.section \"Aptuni Aptuni, a personal contex\"",
+    "msg": "1729px, 2.05 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#aptuni section.section \"Aptuni Aptuni, a personal contex\""
+    ]
+   },
+   {
+    "check": "hero-maxchars",
+    "where": "section.hero.hero--split section.hero.hero--split \"Ruihao Mei · BSc Mathematics wit\"",
+    "msg": "with a 45-character h1 (heroes.json maxChars): ends at y 868, past the fold (844): 1.03 screens tall",
+    "fix": "shorten the h1 or give the hero room for the longest headline",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-maxchars"
+    ],
+    "wheres": [
+     "section.hero.hero--split section.hero.hero--split \"Ruihao Mei · BSc Mathematics wit\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "nav",
+    "where": "header.nav > div.wrap.nav__bar > a.nav__logo \"R Ruihao Mei\"",
+    "msg": "the nav is lopsided: its first item starts 7px inside the content's edge (80px), while its last ends on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cut-text",
+    "where": "p.t-stat.mo-cr > span.mo-cr__col > span.mo-cr__strip > span:nth-of-type(2) \"5\"",
+    "msg": "cut 44px at the bottom by the overflow of div.grid.figs > div.span-3:nth-of-type(1) > p.t-stat.mo-cr > span.mo-cr__col (inside a held section or scroll scene, whose motion --quick does not check) (and 3 more like it: \"3\", \"4\", \"7\")",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#lines > div.wrap > div.grid.figs \"4 5 6 7 8 9 0 1 2 3 4 first-author manus\"",
+    "msg": "starts an animation (1.4 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-cr__strip (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "article.card.card--open:nth-of-type(2) > div.panel.panel--type > div.vwin.vwin--type > p.type-figure \"FoSE\"",
+    "msg": "2 lines of plain text set larger than the section headings (72px against h2 48px)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#honours / footer#contact",
+    "msg": "204px between these sections, -38% against the median 331px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "div.wrap.stack-6 > div.grid:nth-of-type(2) > article.card.card--open:nth-of-type(1) > h3 \"From points deductions to commitments\"",
+    "msg": "touches the picture or panel above it (2px) (and 2 more like it: \"Led the FoSE recruitment\", \"Led UNNC's only MCM Fina\")",
+    "fix": "leave 8px or more between a picture and its caption, and more between rows than inside a row",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "section#honours \"Honours and awards\"",
+    "msg": "1 section over 90 words a screen outside the UI mocks (\"Honours and awards\" 101); 62 words a screen across the page (622 words in 10 screens): a tech page says it in about 80 or fewer",
+    "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-contrast",
+    "where": "div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--secondary \"Download CV\"",
+    "msg": "the button \"Download CV\" (#1f1f1f) stands only 1.15:1 off the ground around it: it reads as part of the ground, or as switched off",
+    "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-empty",
+    "where": "div#term-home > div.term__scenes > img.term__scene:nth-of-type(1) \"effect (paper-garden)\"",
+    "msg": "data-scene img.term__scene:nth-of-type(1) holds no canvas, svg or picture at 1440px: its scene never drew (its script or stylesheet did not load, or it threw), so the card shows only its ground",
+    "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-empty",
+    "where": "div#term-home > div.term__scenes > img.term__scene:nth-of-type(2) \"effect (koi-mosaic)\"",
+    "msg": "data-scene img.term__scene:nth-of-type(2) holds no canvas, svg or picture at 1440px: its scene never drew (its script or stylesheet did not load, or it threw), so the card shows only its ground",
+    "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-empty",
+    "where": "div#term-home > div.term__scenes > img.term__scene:nth-of-type(3) \"effect (aurora)\"",
+    "msg": "data-scene img.term__scene:nth-of-type(3) holds no canvas, svg or picture at 1440px: its scene never drew (its script or stylesheet did not load, or it threw), so the card shows only its ground",
+    "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-empty",
+    "where": "div#term-home > div.term__scenes > img.term__scene:nth-of-type(4) \"effect (night-reef)\"",
+    "msg": "data-scene img.term__scene:nth-of-type(4) holds no canvas, svg or picture at 1440px: its scene never drew (its script or stylesheet did not load, or it threw), so the card shows only its ground",
+    "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-empty",
+    "where": "div#term-home > div.term__scenes > img.term__scene:nth-of-type(5) \"effect (departure-board)\"",
+    "msg": "data-scene img.term__scene:nth-of-type(5) holds no canvas, svg or picture at 1440px: its scene never drew (its script or stylesheet did not load, or it threw), so the card shows only its ground",
+    "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-empty",
+    "where": "div#term-home > div.term__scenes > img.term__scene:nth-of-type(6) \"effect (honu-lagoon)\"",
+    "msg": "data-scene img.term__scene:nth-of-type(6) holds no canvas, svg or picture at 1440px: its scene never drew (its script or stylesheet did not load, or it threw), so the card shows only its ground",
+    "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-empty",
+    "where": "div#term-home > div.term__scenes > img.term__scene:nth-of-type(7) \"effect (halftone-dawn)\"",
+    "msg": "data-scene img.term__scene:nth-of-type(7) holds no canvas, svg or picture at 1440px: its scene never drew (its script or stylesheet did not load, or it threw), so the card shows only its ground",
+    "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "effect-kind",
+    "where": "div#term-home > div.term__scenes > img.term__scene:nth-of-type(1)",
+    "msg": "7 big scenes on a software page (data-big-scene or photo data-scene 7, data-print 0, large WebGL canvases that are no data-fx ground 0): one is allowed (house rule)",
+    "fix": "keep one big scene and turn the others into still pictures or the UI",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary:nth-of-type(2) \"email ruihao\"",
+    "msg": "\"email ruihao\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#industry / section#lens",
+    "msg": "488px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
+    "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-styles",
+    "where": "div.grid.head2 > div.span-6.start-7 > div.lens > button.lens__opt:nth-of-type(1) \"Admissions\"",
+    "msg": "on the phone 3 buttons run the full width of their column, but  \"Admissions\" is 126px of 342px: one action in two sizes",
+    "fix": "give every button the same width rule on the phone: all full width, or all at their own width",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#honours \"Honours and awards\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#aptuni / section#people",
+    "msg": "145px between these sections, -35% against the median 222px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#industry / section#lens",
+    "msg": "145px between these sections, -35% against the median 222px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "link-styles",
+    "where": "div.wrap > ul.lm-list > li:nth-of-type(1) > a \"Research Dec 2026 · Paper published in M\"",
+    "msg": "text links in 3 looks: border 1px, regular (3, like \"Research Dec 2026 · \"); underline, regular (6, like \"See all research\"); no line, regular (10, like \"Research\")",
+    "fix": "give text links one look wherever they sit: one underline, one weight",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-stat-strip",
+    "msg": "stat strip x1",
+    "fix": "a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"4 / 2 / 3 / 6\"",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 153,
+   "layout": 6
+  }
+ },
+ "open": [
+  {
+   "check": "screen-height",
+   "where": "#aptuni section.section \"Aptuni Aptuni, a personal contex\"",
+   "msg": "1729px, 2.05 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#aptuni section.section \"Aptuni Aptuni, a personal contex\""
+   ]
+  },
+  {
+   "check": "hero-maxchars",
+   "where": "section.hero.hero--split section.hero.hero--split \"Ruihao Mei · BSc Mathematics wit\"",
+   "msg": "with a 45-character h1 (heroes.json maxChars): ends at y 868, past the fold (844): 1.03 screens tall",
+   "fix": "shorten the h1 or give the hero room for the longest headline",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-maxchars"
+   ],
+   "wheres": [
+    "section.hero.hero--split section.hero.hero--split \"Ruihao Mei · BSc Mathematics wit\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "copy-headings",
+   "where": "div.group:nth-of-type(1) > div.grid > a.card.card--open:nth-of-type(2) > h3 \"Clears lesions the stenosis rule misses\"",
+   "msg": "\"Clears lesions the stenosis rule misses\" names no product, part, place or section (7 headings like it; at most one brand line per page) (and 6 more like it: \"Adapts a risk model to a\", \"Aptuni, a personal conte\", \"From points deductions t\", \"Led the FoSE recruitment\", ...)",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "div.group:nth-of-type(1) > div.grid > a.card.card--open:nth-of-type(2) > h3 \"Clears lesions the stenosis rule misses\""
+   ],
+   "reason": "copy.md asks card titles to be a verb plus an object; these card titles name what each research project did, and their h2 names the section (research projects)"
+  }
+ ],
+ "warnCount": 24,
+ "at": "2026-12-10T18:30:13.487Z",
+ "openTold": true
+}

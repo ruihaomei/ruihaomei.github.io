@@ -1,0 +1,11 @@
+{
+ "page": "dist/index.html",
+ "url": null,
+ "root": "dist",
+ "kind": "software",
+ "category": "applied mathematics researcher who builds open-source AI tools",
+ "primary": "Email Ruihao",
+ "rounds": 3,
+ "start": "2026-12-10T16:19:56.903Z",
+ "by": "gate.mjs --start"
+}

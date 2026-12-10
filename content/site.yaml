@@ -1,0 +1,63 @@
+# Language-neutral settings and facts. Copy lives in content/copy/<lang>.yaml.
+# Every number shown on the site must also be listed under `numbers` (scripts/check.mjs enforces it).
+
+name: { en: Ruihao Mei, zh: 梅睿豪 }
+initial: R
+email: RuihaoMei2027@126.com
+origin: https://ruihaomei.github.io
+
+links:
+  github: https://github.com/ruihaomei
+  orcid: https://orcid.org/0009-0002-8693-3380
+  agensi: https://www.agensi.io/skills/aptuni-top-down-study-sprint
+  aptuni: https://github.com/ruihaomei/aptuni
+  pypi: https://pypi.org/project/aptuni/
+  vibeswitch: https://github.com/ruihaomei/vibeswitch
+  vibeswitch_site: https://ruihaomei.github.io/vibeswitch/
+  vibeswitch_pr: https://github.com/davepoon/buildwithclaude/pull/823
+  buildwithclaude: https://www.buildwithclaude.com
+  research_memory: https://github.com/ruihaomei/research-memory
+  ctffr_app: https://github.com/ruihaomei/ctffr-app
+  notebook_ferry: https://github.com/ruihaomei/notebook-ferry
+  her_vengeance: https://ruihaomei.github.io/her-vengeance/
+  doi_measurement: https://doi.org/10.1016/j.measurement.2026.123283
+  doi_dapic: https://doi.org/10.1109/DAPIC66097.2025.00161
+  doi_zenodo: https://doi.org/10.5281/zenodo.20556659
+  sic_repo: https://github.com/ruihaomei/SiC-measurement-pub
+  lunar_repo: https://github.com/ruihaomei/lunar-logistics-ress
+
+# GoatCounter (cookie-free page counts). Create a site at goatcounter.com, then put its code here,
+# e.g. "ruihaomei" for https://ruihaomei.goatcounter.com. Empty = no analytics script on the page.
+goatcounter: ""
+
+# The line map: one main line and five branches. `from` is the month the line starts (YYYY-MM).
+# `colour` is the line on the map and the world's accent; `lens` orders the home page per reader.
+lines:
+  - { id: research, slug: research, colour: "#C29A77", from: 2023-09, main: true }
+  - { id: industry, slug: industry, colour: "#4FB286", from: 2024-07 }
+  - { id: people, slug: people, colour: "#D9774B", from: 2024-09 }
+  - { id: lens, slug: lens, colour: "#E5484D", from: 2025-09 }
+  - { id: tools, slug: open-source, colour: "#F2C14E", from: 2026-06 }
+  - { id: aptuni, slug: aptuni, colour: "#45C9CA", from: 2026-09 }
+
+# Reader lenses: the order of the branch sections on the home page and which CV the button opens.
+lenses:
+  research: { order: [aptuni, people, tools, industry, lens], cv: academic }
+  hiring: { order: [industry, tools, aptuni, people, lens], cv: academic }
+  build: { order: [tools, aptuni, industry, lens, people], cv: academic }
+
+# Downloadable CVs (phone-free web copies, generated from the LaTeX sources; see docs/UPDATE_GUIDE.md).
+cv:
+  academic: { en: /cv/Ruihao_Mei_Academic_CV.pdf, zh: /cv/Ruihao_Mei_Academic_CV_zh.pdf }
+
+# Every figure that may appear in visible text. Years 2000-2030 and list numbers are exempt.
+numbers: [
+  "3.99", "4.0", "2", "100", "3", "135", "98", "95", "94", "1", "4", "6", "5", "0",
+  "1.41", "3.21", "59.6", "12,960", "10", "15",
+  "615", "183", "0.062", "0.064", "0.592", "0.769", "45", "87", "51.7", "0.80", "50",
+  "1,001", "835", "12", "24", "36", "87.6", "0.001",
+  "210", "981", "244", "1,153", "432", "5.373", "61",
+  "14", "61.4", "88.1", "101,088", "0.507", "0.601", "0.773", "0.350",
+  "60", "72.0", "58.6", "13.4", "3.4", "0.69", "0.82", "38", "823", "8", "200", "0.15", "1.5",
+  "2.5", "20", "40", "25", "12–15", "3–4", "0–10", "1.6", "0.2", "2.0", "26", "1972", "2020", "400", "800", "1,200", "7", "9", "11"
+]

@@ -1,0 +1,2 @@
+# Writer notes (one line per ticket)
+- T01 full EN polish + ZH (≈8 min, gemini-4-neon-high): structure 441/441 keys kept, numbers clean. Good: plain-reader fixes (added "infrared", "coronary"), removed repeated phrases, natural ZH. Fixed by lead: crash "severity" misread as "predicts crashes"; "then" implying a trip after the exchange; "earliest delivery" → completion; invented "宣讲与接待"; months in 汉字 → digits; official scholarship names; hero h1 lengths. Lesson: give per-hero maxChars in the ticket, and say what each model predicts in one plain line.

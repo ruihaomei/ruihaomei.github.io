@@ -1,0 +1,203 @@
+
+\documentclass[10pt,a4paper]{article}
+\usepackage[left=1.40cm,right=1.40cm,top=0.98cm,bottom=1.02cm,footskip=0.45cm]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+\setmainfont{texgyrepagella-regular.otf}[
+  BoldFont=texgyrepagella-bold.otf,
+  ItalicFont=texgyrepagella-italic.otf,
+  BoldItalicFont=texgyrepagella-bolditalic.otf,
+  Ligatures=TeX,
+  Numbers=Lining
+]
+\newfontfamily\sffam{texgyreheros-regular.otf}[
+  BoldFont=texgyreheros-bold.otf,
+  ItalicFont=texgyreheros-italic.otf,
+  BoldItalicFont=texgyreheros-bolditalic.otf,
+  Ligatures=TeX
+]
+\setCJKmainfont{Songti SC}[BoldFont={Songti SC Bold}]
+\setCJKsansfont{Hiragino Sans GB}[UprightFont={Hiragino Sans GB W3},BoldFont={Hiragino Sans GB W6}]
+\newCJKfontfamily\cjksf{Hiragino Sans GB}[UprightFont={Hiragino Sans GB W3},BoldFont={Hiragino Sans GB W6}]
+
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt minus 0.1pt
+
+\definecolor{ink}{HTML}{14212E}
+\definecolor{accent}{HTML}{123B5E}
+\definecolor{muted}{HTML}{4F5E6B}
+\definecolor{rulec}{HTML}{C4D0DA}
+\definecolor{band}{HTML}{F1F5F8}
+\color{ink}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\raggedright
+
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\color{muted}\sffam\cjksf\fontsize{7.2}{8}\selectfont 梅睿豪 · 通用学术简历（研究生申请）}
+\fancyfoot[R]{\color{muted}\sffam\cjksf\fontsize{7.2}{8}\selectfont 第 \thepage\ 页 / 共 2 页}
+
+\newcommand{\cvsection}[1]{%
+  \vspace{6.2pt}%
+  \needspace{3\baselineskip}%
+  {\sffam\cjksf\bfseries\fontsize{9.5}{9.5}\selectfont\color{accent}#1}\par
+  \vspace{1.6pt}{\color{accent}\hrule height 0.75pt}\vspace{3.0pt}%
+}
+
+\newcommand{\cventry}[2]{%
+  \needspace{3\baselineskip}%
+  \noindent{\sffam\cjksf\bfseries\fontsize{9.4}{11.4}\selectfont\color{ink}#1}\hfill
+  {\sffam\cjksf\fontsize{8.15}{11.4}\selectfont\color{muted}#2}\par\vspace{0.8pt}%
+}
+
+\newcommand{\cvsub}[2]{%
+  \noindent{\sffam\cjksf\fontsize{8.25}{10.2}\selectfont\color{muted}#1}\hfill
+  {\sffam\cjksf\bfseries\fontsize{8.25}{10.2}\selectfont\color{accent}#2}\par\vspace{1.4pt}%
+}
+
+\newcommand{\kvrow}[2]{%
+  \begingroup\setlength{\hangindent}{2.48cm}\setlength{\hangafter}{1}%
+  \noindent\makebox[2.48cm][l]{\sffam\cjksf\bfseries\fontsize{8.55}{12.1}\selectfont\color{accent}#1}%
+  #2\par\endgroup\vspace{2.2pt}%
+}
+
+\newcommand{\statcard}[2]{%
+  \begin{minipage}[t]{0.242\linewidth}\centering
+  {\sffam\cjksf\bfseries\fontsize{11.2}{12.8}\selectfont\color{accent}#1}\\[2pt]
+  {\sffam\cjksf\fontsize{7.2}{9.2}\selectfont\color{muted}#2}%
+  \end{minipage}%
+}
+
+\newcommand{\publine}[3]{%
+  \needspace{2\baselineskip}%
+  \begingroup\setlength{\hangindent}{0.60cm}\setlength{\hangafter}{1}%
+  \noindent\hbox to 0.60cm{\sffam\cjksf\bfseries\fontsize{8.15}{12.1}\selectfont\color{accent}[#1]\hfil}%
+  #2\ {\sffam\cjksf\bfseries\fontsize{7.95}{12.1}\selectfont\color{accent}#3}\par
+  \endgroup\vspace{2.1pt}%
+}
+
+\setlist[itemize]{
+  leftmargin=10.5pt,
+  labelsep=4.5pt,
+  itemsep=1.15pt,
+  topsep=1.5pt,
+  parsep=0pt,
+  partopsep=0pt,
+  label=\textcolor{accent}{\rule[0.24em]{0.26em}{0.26em}}
+}
+
+\begin{document}
+\fontsize{9.4}{12.1}\selectfont
+\noindent\begin{tabularx}{\linewidth}{@{}X@{\hspace{10pt}}r@{}}
+\begin{minipage}[t]{\linewidth}
+{\sffam\cjksf\bfseries\fontsize{20}{22}\selectfont\color{ink}梅睿豪}\hspace{8pt}{\sffam\fontsize{13}{15}\selectfont\color{muted}Ruihao Mei}\par\vspace{4.5pt}
+{\sffam\cjksf\fontsize{9.0}{11.0}\selectfont\color{accent}宁波诺丁汉大学 · 数学与应用数学（2027 届本科） · 研究生申请通用学术简历}\par\vspace{4.5pt}
+{\sffam\cjksf\fontsize{8.2}{10.2}\selectfont\color{ink}\href{mailto:RuihaoMei2027@126.com}{RuihaoMei2027@126.com}\ \textcolor{rulec}{\textbar}\ \href{https://github.com/ruihaomei}{github.com/ruihaomei}\ \textcolor{rulec}{\textbar}\ \href{https://orcid.org/0009-0002-8693-3380}{ORCID: 0009-0002-8693-3380}}\par
+\end{minipage} & 
+\raisebox{\dimexpr-\height+1.15\baselineskip}{\includegraphics[height=2.30cm]{assets/photo.jpg}}\\ 
+\end{tabularx}\par\vspace{3pt}
+\noindent\colorbox{band}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep}\vspace{3.8pt}\statcard{3.99 / 4.0}{WES 认证 GPA\\专业第 2/100 · 英国本部交换}\hfill\statcard{2 篇已发表 + 2 篇在审}{Measurement (一作) · IEEE\\Radiology / RESS 一作在审}\hfill\statcard{宝钢 + 国奖 + MCM F}{宝钢全校 2 人 · 国奖 \textasciitilde{}0.15\%\\美赛 Finalist 全球前 2\%}\hfill\statcard{2 发明专利 + 3 软著}{两项发明专利均已授权\\含 MIT 协议开源应用}\vspace{3.8pt}\end{minipage}}\par
+\cvsection{教育背景}
+\cventry{宁波诺丁汉大学（The University of Nottingham Ningbo China）}{2023.09 -- 2027.07}
+\cvsub{数学科学学院 · 数学与应用数学 荣誉理学学士（BSc Hons，全英文授课）}{中国 · 宁波}
+\kvrow{学业与交换}{GPA \textbf{3.99/4.0}（WES 认证）；专业排名 \textbf{2/100}（2025--26，前 2\%）、3/135（2024--25，前 3\%）；2025.09 -- 2026.06 交换至英国诺丁汉大学本部}
+\kvrow{核心课程}{马尔可夫链（100）、复分析（98）、科学计算（95）、应用数学（94）}
+\cvsection{荣誉与奖学金}
+\noindent\begin{tabularx}{\linewidth}{@{}X@{\hspace{8pt}}X@{}}
+\textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}\textbf{宝钢优秀学生奖学金（全校仅 2 人）}\ \mbox{\textcolor{muted}{\sffam\fontsize{7.7}{8}\selectfont(2026)}} & \textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}浙江省政府奖学金（全校约 1.5\%，连续两年）\ \mbox{\textcolor{muted}{\sffam\fontsize{7.7}{8}\selectfont(2024--2026)}}\\[1.8pt]
+\textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}\textbf{国家奖学金（评选比例约 0.15\%）}\ \mbox{\textcolor{muted}{\sffam\fontsize{7.7}{8}\selectfont(2024--2025)}} & \textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}校级优秀学生 \& 优秀学生干部（约 3\%，连续两年）\ \mbox{\textcolor{muted}{\sffam\fontsize{7.7}{8}\selectfont(2024--2026)}}\\[1.8pt]
+\textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}\textbf{美国数学建模竞赛 MCM Finalist（B 题，前 2\%）}\ \mbox{\textcolor{muted}{\sffam\fontsize{7.7}{8}\selectfont(2026)}} & \textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}院长学术卓越奖学金（学院前 10\%）\ \mbox{\textcolor{muted}{\sffam\fontsize{7.7}{8}\selectfont(2023--2024)}}\\[1.8pt]
+\textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}执行校长学术卓越奖学金（学院前 5\%，连续两年）\ \mbox{\textcolor{muted}{\sffam\fontsize{7.7}{8}\selectfont(2024--2026)}} & \textcolor{accent}{\rule[0.24em]{0.24em}{0.24em}}\hspace{4pt}欧莱雅 BRANDSTORM 创新赛（中国大陆前 200）\ \mbox{\textcolor{muted}{\sffam\fontsize{7.7}{8}\selectfont(2026)}}\\[1.8pt]
+\end{tabularx}\par
+\cvsection{学术论文与在审手稿}
+\publine{1}{\textbf{Mei, R.} et al. (2026). Model-adequacy-guided infrared reflectance thickness metrology: Separating two-beam truncation error, model-choice sensitivity, and conditional uncertainty. \textit{Measurement}, Article 123283. doi: 10.1016/j.measurement.2026.123283}{（已发表 · 第一作者）}
+\publine{2}{\textbf{Mei, R.}, Xiang, C., \& Hu, Y. (2025). Research on stair age and usage patterns based on linear regression and maximum likelihood estimation. \textit{2025 IEEE DAPIC}, pp. 857--863. doi: 10.1109/DAPIC66097.2025.00161}{（已发表 · 第一作者兼通讯作者）}
+\publine{3}{基于机器学习的冠脉 CT-FFR 预测（Machine Learning for CT-FFR Prediction）. \textit{Radiology}}{（第一作者 · 审稿中）}
+\publine{4}{地月物流系统的可靠性驱动产能规划（Reliability-Informed Capacity Planning for Earth--Moon Logistics）. \textit{Reliability Engineering \& System Safety}}{（第一作者 · 审稿中）}
+\cvsection{科研经历}
+\cventry{红外反射测厚中的模型充分性诊断}{2025.08 -- 2026.09}
+\cvsub{宁波诺丁汉大学 数学科学学院 · 科研实习生｜导师：Dr. Elsaid Zahran}{第一作者 · Measurement 已发表}
+\begin{itemize}
+\item 提出模型充分性诊断方法，在无独立参考厚度的条件下判定双光束近似适用边界，分离截断误差与模型选择敏感性并量化条件不确定度。
+\item 构建 Airy 与传输矩阵正演模型实现厚度反演，在 \textbf{12,960 组}固定随机种子合成实验中将往返因子 $|q|$ 标定为模型充分性诊断指标。
+\item 设计多入射角联合拟合以约束厚度不变性；在实测 SiC 光谱上，双光束截断仅引起 \textbf{1.41--3.21 nm} 偏差，而不同建模选择导致 \textbf{59.6 nm} 离散。
+\end{itemize}
+\vspace{3.3pt}
+\cventry{基于机器学习的冠脉 CT-FFR 预测与时间验证}{2025.08 -- 2026.08}
+\cvsub{浙江医院科研部 · 科研实习生｜导师：Dr. Jianlin Shao}{第一作者 · Radiology 在审}
+\begin{itemize}
+\item 主导 615 例开发病变与 183 例时间独立验证病变的建模与验证，采用按患者分组重采样与防数据泄漏预处理流程。
+\item 在统一口径下评测 6 类回归模型并选定直方图梯度提升，开发集与时间验证集 MAE 稳定（\textbf{0.062 vs. 0.064}）；加入 CCTA 解剖与斑块特征后，AUC 由纯临床特征的 \textbf{0.592 提升至 0.769}。
+\item 准确排除 \textbf{45/87（51.7\%）}例功能学阴性病变（CT-FFR > 0.80），而传统狭窄 $\ge$ 50\% 规则均无法排除；开源发布 MIT 协议端到端预测应用（github.com/ruihaomei/ctffr-app）。
+\end{itemize}
+\vspace{3.3pt}
+\cventry{地月物流系统的可靠性驱动产能规划}{2026.03 -- 2026.08}
+\cvsub{宁波诺丁汉大学 理工学院 · 科研实习生｜导师：Dr. Elsaid Zahran}{第一作者 · RESS 在审}
+\begin{itemize}
+\item 建立线性规划模型最小化向月球运送 1 亿吨物资的总工期，综合建模火箭与太空电梯净着陆载荷及单次运输 12--15 个发射窗口约束。
+\item 仅依据运力上限与失效率推导两类通道运量占比的解析上下界，使分配结论不依赖于假设的单位成本曲线。
+\item 在 \textbf{432 组}情景分析中证实：失效率将最早完工时间由 210--981 年延至 244--1,153 年且通道占比稳定；火箭仅承担 \textbf{$\le$ 5.373\%} 总运量即可将纯电梯工期最多\textbf{缩短 61 年}。
+\end{itemize}
+\vspace{3.3pt}
+\cventry{跨中心腰椎间盘突出术后复发生存预测与域自适应}{2025.09 -- 2026.08}
+\cvsub{浙江医院科研部 · 科研实习生｜导师：Dr. Jianlin Shao}{已获发明专利授权}
+\begin{itemize}
+\item 将术后复发建模为跨两家医院的右删失生存预测问题（训练集 1,001 例、外部验证集 835 例），集成梯度提升 Cox 与随机生存森林，在 12、24、36 个月窗口分别拟合权重。
+\item 训练域分类器量化跨院患者特征分布偏移，仅利用目标医院协变量（不使用结局）对训练样本重加权，保留 \textbf{87.6\%} 有效样本量。
+\item 依据折外风险评分三分位数划分低、中、高风险组，在外部医院验证队列上实现无复发生存曲线显著分离（log-rank \textbf{$p < 0.001$}）。
+\end{itemize}
+\vspace{3.3pt}
+\cventry{面向道路安全风险评估的混合贝叶斯网络}{2025.07 -- 2026.05}
+\cvsub{宁波诺丁汉大学 理工学院 · 科研实习生｜导师：Dr. Elsaid Zahran}{核心研究课题}
+\begin{itemize}
+\item 耦合贝叶斯网络与 AutoGluon，以经校准及 Dirichlet 平滑的集成后验替换事故严重度节点条件概率表，保留证据传播、敏感性分析与情景推断功能。
+\item 基于 14 个情境变量的联合经验分布构建五级事故情境稀有度指标，将 2021 年留出集预测准确率由 \textbf{61.4\% 提升至 88.1\%}。
+\item 在 101,088 起事故的时间留出集上验证，严重度宏平均 AUC 由 \textbf{0.507 升至 0.601}，重伤及死亡（KSI）类别准确率达 \textbf{0.773}（独立集成模型为 0.350）。
+\end{itemize}
+\vspace{3.3pt}
+\cventry{基于表面磨损的无损台阶年代与通行模式反演}{2025.01 -- 2025.03}
+\cvsub{宁波诺丁汉大学 理工学院 · 科研实习生}{第一作者兼通讯作者 · IEEE DAPIC}
+\begin{itemize}
+\item 提出仅依据表面磨损测量反演台阶使用年代与历史上下行客流比例的无损方法，结合 Archard 磨损定律与对数线性回归建模年代并以 Delta 方法量化不确定度。
+\item 采用最大似然估计拟合镜像 Beta 方向磨损分布，经混合拟合与网格搜索恢复历史客流比例；在受控数据验证有效并测得实测台阶上行客流占比约 \textbf{60\%}。
+\end{itemize}
+\cvsection{专利、软件著作权与开源成果}
+\begin{itemize}
+\item \textbf{授权发明专利（2 项，2026.08 授权；第二发明人，专利权人：浙江医院）}：《基于自适应预处理与堆叠集成学习的冠脉血流储备分数预测方法和装置》（ZL 2026 1 0721002.2）；《基于域偏移校正的腰椎间盘突出术后复发风险预测系统》（ZL 2026 1 0750651.5）。
+\item \textbf{软件著作权与开源软件}：登记中国国家软件著作权 3 项（2025--2026，其中 2 项为主要贡献人）；开源发布端到端 CT-FFR 预测应用 ctffr-app（MIT 协议，github.com/ruihaomei/ctffr-app）。
+\end{itemize}
+\cvsection{专业与科研助理实习经历}
+\cventry{上海得物信息集团 · 数据分析师实习生}{2026.07 -- 2026.08}
+\begin{itemize}
+\item 构建自动化 SQL 归因流程诊断一线满意度下滑（72.0\% $\rightarrow$ 58.6\%），对齐业务、BI 与数仓指标口径，将常规排查耗时由 3--4 小时缩短至 \textbf{5 分钟以内}；应用结构份额分解（Shift-Share）与置换检验分离真实服务变化与客群构成偏移。
+\item 基于多源客服数据训练 XGBoost 分类器识别舆情升级风险工单，将 SHAP 关键驱动因子沉淀为常态监控指标；以多目标工单路由评分替代随机派单，灰度期一次解决率\textbf{相对提升 15\%}、满意度提升 \textbf{3.4 个百分点}。
+\end{itemize}
+\vspace{3.3pt}
+\cventry{中国科学院城市环境研究所 · 科研助理实习生}{2025.07 -- 2025.09}
+\begin{itemize}
+\item 按 PRISMA 规范开展中国东部河流抗生素抗性基因（ARGs）系统文献综述，核查研究目标、采样点与报告浓度，整合异质数据构建可追溯元分析数据集，识别空间覆盖、测量口径与水文连通性缺口。
+\item 提出以图神经网络（GNN）建模流域上下游采样点关系的方案，完成探索性分析、特征构造与小规模可行性实验。
+\end{itemize}
+\vspace{3.3pt}
+\cventry{奇瑞徽银汽车金融 · 数据分析师实习生}{2024.07 -- 2024.08}
+\begin{itemize}
+\item 协助以 XGBoost 重构人工规则信贷风控体系，搭建 0--10 级客户风险分层框架；建立覆盖数据核验、特征工程、交叉验证与超参调优的可复现 SQL/Python 管线，样本外 ROC-AUC 由 \textbf{0.69 提升至 0.82}，并以 SHAP 与置换重要性向业务方汇报风险驱动因素。
+\end{itemize}
+\cvsection{专业技能与语言}
+\kvrow{编程与工具}{熟练使用 Python（NumPy, pandas, SciPy, scikit-learn, statsmodels, XGBoost, Matplotlib）、R、MATLAB、SQL、Git/GitHub、\LaTeX{}、Tableau、Excel/VBA；熟悉 Claude Code、OpenCode、Codex}
+\kvrow{统计与机器学习}{回归分析、树模型与集成学习（Random Forest, XGBoost, CatBoost, Stacking）、聚类、贝叶斯建模、生存分析、因果推断、域自适应}
+\kvrow{语言能力}{英语（流利）、普通话}
+\end{document}

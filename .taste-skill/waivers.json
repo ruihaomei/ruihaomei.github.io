@@ -1,0 +1,3 @@
+[
+  { "check": "copy-headings", "target": "Clears lesion", "reason": "copy.md asks card titles to be a verb plus an object; these card titles name what each research project did, and their h2 names the section (research projects)" }
+]

@@ -1,0 +1,27 @@
+# Stations on the line map, newest first is not required. One entry = one thing that happened.
+# date: YYYY-MM, places the station on the map. when: what the page prints (defaults to the date).
+# line: one of the ids in site.yaml. news: true shows it in the "Latest" list on the home page.
+# The most common update to this site is adding one entry here (docs/UPDATE_GUIDE.md).
+
+- { date: 2023-09, line: research, en: "Started BSc Mathematics with Applied Mathematics at UNNC", zh: "进入宁波诺丁汉大学数学与应用数学专业" }
+- { date: 2024-07, line: industry, en: "Credit-risk internship at Chery Huiyin Motor Finance", zh: "奇瑞徽银汽车金融风控数据实习" }
+- { date: 2024-08, line: people, en: "Track leader, panda-conservation field team, Ya'an", zh: "暑期社会实践熊猫保护线线长，四川雅安" }
+- { date: 2024-10, line: people, when: "2024–25", en: "HR director, UNNC Youth Volunteer Association", zh: "宁诺青年志愿者协会人力资源部部长" }
+- { date: 2025-02, line: research, en: "First paper: stair wear, IEEE DAPIC 2025", zh: "第一篇论文：楼梯磨损，IEEE DAPIC 2025", href: doi_dapic }
+- { date: 2025-07, line: industry, en: "Research assistant, CAS Institute of Urban Environment", zh: "中科院城市环境研究所科研助理" }
+- { date: 2025-08, line: research, en: "Began CT-FFR and infrared metrology projects", zh: "开始 CT-FFR 与红外测厚项目" }
+- { date: 2025-09, line: lens, en: "Exchange year at the University of Nottingham, UK", zh: "赴英国诺丁汉大学本部交换一年" }
+- { date: 2026-01, line: lens, en: "New Year under the aurora in Norway", zh: "在挪威的极光下跨年" }
+- { date: 2026-03, line: research, en: "Began the Earth–Moon logistics project", zh: "开始地月物流项目" }
+- { date: 2026-05, line: research, when: "2026", en: "MCM Finalist, top 2% worldwide, as team lead", zh: "带队获得美赛 Finalist（全球前 2%）" }
+- { date: 2026-05, line: people, when: "2026", en: "L'Oréal BRANDSTORM 2026, Mainland China top 200", zh: "欧莱雅 BRANDSTORM 2026 中国大陆前 200" }
+- { date: 2026-07, line: industry, en: "Data analyst internship at Dewu", zh: "得物数据分析实习" }
+- { date: 2026-07, line: tools, en: "Released Research Memory", zh: "发布 Research Memory", href: research_memory }
+- { date: 2026-08, line: research, en: "Two invention patents granted", zh: "两项发明专利获得授权", news: true }
+- { date: 2026-09, line: tools, en: "Released the CT-FFR app under MIT", zh: "以 MIT 协议开源 CT-FFR 应用", href: ctffr_app }
+- { date: 2026-09, line: aptuni, en: "Published Aptuni on PyPI", zh: "Aptuni 发布到 PyPI", href: pypi }
+- { date: 2026-10, line: research, when: "2026", en: "Baosteel Scholarship, one of two in the university", zh: "宝钢优秀学生奖学金，全校 2 人之一" }
+- { date: 2026-11, line: tools, en: "VibeSwitch merged into buildwithClaude", zh: "VibeSwitch 被 buildwithClaude 收录", href: vibeswitch_pr, news: true }
+- { date: 2026-12, line: aptuni, en: "Top-Down Study Sprint went live on Agensi", zh: "Top-Down Study Sprint 在 Agensi 上架", href: agensi, news: true }
+- { date: 2026-12, line: lens, en: "Curated and built the Her Vengeance film festival site", zh: "策划并搭建 Her Vengeance 电影节网站", href: her_vengeance }
+- { date: 2026-12, line: research, en: "Paper published in Measurement", zh: "论文发表于 Measurement", href: doi_measurement, news: true }
