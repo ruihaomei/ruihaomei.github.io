@@ -1,34 +1,25 @@
 {
- "start": "2026-12-10T16:19:56.903Z",
- "round": 3,
+ "start": "2026-12-10T18:57:22.237Z",
+ "round": 1,
  "idle": 0,
  "errors": 0,
- "status": "open",
+ "status": "pass",
  "history": [
   {
-   "at": "2026-12-10T17:06:45.325Z",
+   "at": "2026-12-10T18:59:59.387Z",
    "mode": "manual",
    "status": "fail",
-   "fails": 38,
+   "fails": 1,
    "round": 1,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-12-10T17:56:43.966Z",
+   "at": "2026-12-10T19:05:54.146Z",
    "mode": "manual",
-   "status": "fail",
-   "fails": 12,
-   "round": 2,
-   "reused": false,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-10T18:30:13.486Z",
-   "mode": "manual",
-   "status": "open",
-   "fails": 2,
-   "round": 3,
+   "status": "pass",
+   "fails": 0,
+   "round": 1,
    "reused": false,
    "stopHookActive": false
   }
@@ -42,15 +33,15 @@
   "category": "applied mathematics researcher who builds open-source AI tools",
   "primary": "Email Ruihao",
   "rounds": 3,
-  "start": "2026-12-10T16:19:56.903Z",
+  "start": "2026-12-10T18:57:22.237Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "8ca380ba6da9c1fd:d1818f8d",
+ "roundKey": "76af4aa9ba166d33:d1818f8d",
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "fp": "8ca380ba6da9c1fd",
+ "fp": "89eae687ef39a952",
  "page": "dist/index.html",
  "found": {
   "fails": [
@@ -68,38 +59,6 @@
     ],
     "wheres": [
      "div.group:nth-of-type(1) > div.grid > a.card.card--open:nth-of-type(2) > h3 \"Clears lesions the stenosis rule misses\""
-    ]
-   },
-   {
-    "check": "screen-height",
-    "where": "#aptuni section.section \"Aptuni Aptuni, a personal contex\"",
-    "msg": "1729px, 2.05 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
-    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
-    "widths": [
-     390
-    ],
-    "from": "layout",
-    "ids": [
-     "screen-height"
-    ],
-    "wheres": [
-     "#aptuni section.section \"Aptuni Aptuni, a personal contex\""
-    ]
-   },
-   {
-    "check": "hero-maxchars",
-    "where": "section.hero.hero--split section.hero.hero--split \"Ruihao Mei · BSc Mathematics wit\"",
-    "msg": "with a 45-character h1 (heroes.json maxChars): ends at y 868, past the fold (844): 1.03 screens tall",
-    "fix": "shorten the h1 or give the hero room for the longest headline",
-    "widths": [
-     390
-    ],
-    "from": "layout",
-    "ids": [
-     "hero-maxchars"
-    ],
-    "wheres": [
-     "section.hero.hero--split section.hero.hero--split \"Ruihao Mei · BSc Mathematics wit\""
     ]
    }
   ],
@@ -357,44 +316,11 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 153,
+   "consistency": 150,
    "layout": 6
   }
  },
- "open": [
-  {
-   "check": "screen-height",
-   "where": "#aptuni section.section \"Aptuni Aptuni, a personal contex\"",
-   "msg": "1729px, 2.05 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
-   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
-   "widths": [
-    390
-   ],
-   "from": "layout",
-   "ids": [
-    "screen-height"
-   ],
-   "wheres": [
-    "#aptuni section.section \"Aptuni Aptuni, a personal contex\""
-   ]
-  },
-  {
-   "check": "hero-maxchars",
-   "where": "section.hero.hero--split section.hero.hero--split \"Ruihao Mei · BSc Mathematics wit\"",
-   "msg": "with a 45-character h1 (heroes.json maxChars): ends at y 868, past the fold (844): 1.03 screens tall",
-   "fix": "shorten the h1 or give the hero room for the longest headline",
-   "widths": [
-    390
-   ],
-   "from": "layout",
-   "ids": [
-    "hero-maxchars"
-   ],
-   "wheres": [
-    "section.hero.hero--split section.hero.hero--split \"Ruihao Mei · BSc Mathematics wit\""
-   ]
-  }
- ],
+ "open": [],
  "waived": [
   {
    "check": "copy-headings",
@@ -415,6 +341,5 @@
   }
  ],
  "warnCount": 24,
- "at": "2026-12-10T18:30:13.487Z",
- "openTold": true
+ "at": "2026-12-10T19:05:54.146Z"
 }

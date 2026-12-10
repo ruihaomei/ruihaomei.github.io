@@ -374,3 +374,7 @@ html[data-lens="hiring"] .footer p.topics[data-lens-show="hiring"], html[data-le
 .hero--centred .hero__window { background: url("/img/interference-still.webp") center top / cover no-repeat, var(--surface); }
 /* Chinese headlines: balanced lines, so a two-character word such as 检验 is not split at the line end */
 html[lang="zh-CN"] :is(h1, h2, h3) { text-wrap: balance; }
+@media (max-width: 639px) {
+  .hero--split .hero__media { min-height: 200px; margin-top: var(--s-5); }
+  .hero--split .hero-facts { margin-top: var(--s-3); }
+}
