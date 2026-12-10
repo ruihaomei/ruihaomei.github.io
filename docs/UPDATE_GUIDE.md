@@ -115,3 +115,7 @@ Share links: `https://ruihaomei.github.io/?lens=hiring`, `?lens=build`.
 1. Create the public repo `ruihaomei/ruihaomei.github.io` and push `main`.
 2. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
 3. The push (or Actions → Run workflow) builds, checks and deploys to https://ruihaomei.github.io/. Tag it `vYYYY.MM.DD`.
+
+## Line breaks in headlines
+
+In `home.hero.h1` a `|` marks where the line may break (rendered as `<br>`). The Chinese headline uses it (`我做经得起|检验的模型。`) so that a two-character word is never split at the line end. English needs none.

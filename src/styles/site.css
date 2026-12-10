@@ -372,3 +372,5 @@ html[data-lens="hiring"] .footer p.topics[data-lens-show="hiring"], html[data-le
 }
 /* the interference effect's still fallback: a captured frame of the shader, under the canvas */
 .hero--centred .hero__window { background: url("/img/interference-still.webp") center top / cover no-repeat, var(--surface); }
+/* Chinese headlines: balanced lines, so a two-character word such as 检验 is not split at the line end */
+html[lang="zh-CN"] :is(h1, h2, h3) { text-wrap: balance; }

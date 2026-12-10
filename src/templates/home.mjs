@@ -17,7 +17,7 @@ export function home(ctx) {
   <div class="wrap"><div class="hero-text grid hero__grid">
     <div class="hero__text span-5">
       <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>${esc(h.hero.notice)}</p>
-      <h1 id="hero-h">${esc(h.hero.h1)}</h1>
+      <h1 id="hero-h">${esc(h.hero.h1).replace('|', '<br>')}</h1>
       <p class="hero__lead">${esc(h.hero.lead)}</p>
       <div class="btn-row"><a class="btn btn--primary" href="mailto:${site.email}">${esc(t.common.email)}${arrow}</a><a class="btn btn--secondary" href="${cvHref}" data-cv>${esc(t.common.cv)}</a></div>
       <dl class="hero-facts">${h.hero.facts.map((f) => `<div><dt>${esc(f.dt)}</dt><dd>${esc(f.dd)}</dd></div>`).join('')}</dl>
