@@ -19,6 +19,7 @@ const JOBS = [
   ['lens-path', ['assets-src/lens/path.jpg'], [480, 768]],
   ['lens-square', ['assets-src/lens/pd.jpg'], [640, 1024]],
   ['fig-sic-finesse', ['assets-src/research/sic-finesse-bias.png'], [800, 1400, 2200]],
+  ['fig-lunar-cone', ['assets-src/research/lunar-mc-cone.png'], [800, 1400, 2400]],
   ['fig-lunar-fraction', ['assets-src/research/lunar-elevator-fraction.png'], [800, 1400, 2357]],
   ['shot-ctffr-single', ['assets-src/projects/ctffr-single.png'], [720, 1440]],
   ['shot-ctffr-batch', ['assets-src/projects/ctffr-batch.png'], [720, 1440]],

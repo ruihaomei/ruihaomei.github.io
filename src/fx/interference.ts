@@ -25,7 +25,7 @@ void main(){
   float glow = exp(-r * r * 2.2);
   float lum = dot(I, vec3(0.299, 0.587, 0.114));
   vec3 Ic = mix(vec3(lum), I, 0.55);            // keep the fringes soft, never a rainbow
-  Ic.b = min(Ic.b, max(Ic.r, Ic.g));             // no violet: blue never leads red and green together
+  Ic.b = min(Ic.b, Ic.g);                         // no violet or magenta: blue never above green
   vec3 film = mix(tint, Ic, 0.6);
   float a = 0.30 + 0.45 * glow;
   vec3 col = mix(ground, film, a * smoothstep(0.0, 0.25, uv.y));

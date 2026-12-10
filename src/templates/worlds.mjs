@@ -24,7 +24,7 @@ export function research({ site, t, lang, imgs, events }) {
     </div>
     <div class="hero__window" data-interference>
       <canvas class="interf" aria-hidden="true"></canvas>
-      <div class="rwin" role="img" aria-label="${esc(rows.map((r) => r.h3).join(', '))}">
+      <div class="rwin ui ui-results" role="img" aria-label="${esc(rows.map((r) => r.h3).join(', '))}">
         <div class="kpi__bar" aria-hidden="true"><span class="term__dots"><i></i><i></i><i></i></span><span>results.csv</span></div>
         ${t.home.research.cards.map((c) => `<div class="rwin__row" aria-hidden="true"><span class="rwin__k">${esc(c.h3)}</span><span class="rwin__v">${esc(c.tag)}</span></div>`).join('')}
       </div>
@@ -66,7 +66,7 @@ export function research({ site, t, lang, imgs, events }) {
   const outputs = `<section class="section g2" id="outputs" aria-labelledby="outputs-h">
   <div class="wrap">
     <div class="group"><div class="section-head"><h2 id="outputs-h">${esc(w.outputs.h2)}</h2></div>${group(g[0])}${group(g[1])}</div>
-    <div class="group">${group(g[2])}</div>
+    <div class="group"><div class="grid grid--top"><div class="span-6">${group(g[2])}</div><figure class="span-6 start-7 out-fig">${img(imgs, 'fig-lunar-cone', w.outputs.fig_alt, { sizes: '(max-width: 639px) 100vw, 44vw' })}</figure></div></div>
   </div>
 </section>`;
   return join(hero, chapters, earlier, outputs);
@@ -151,7 +151,7 @@ export function tools({ site, t, lang, imgs }) {
       ${facts(w.hero.facts)}
     </div>
     <div class="hero__art span-6 start-7">
-      <div class="ly-piece ly-piece--main">${terminal({ site, t: t.home.tools.term, lang, imgs, id: 'term-tools' })}</div>
+      ${terminal({ site, t: t.home.tools.term, lang, imgs, id: 'term-tools' })}
     </div>
   </div></div>
 </section>`;
@@ -179,6 +179,13 @@ export function tools({ site, t, lang, imgs }) {
   return join(hero, vibe, more);
 }
 
+const SNIPPETS = [
+  '<p class="mini-ui__file">aptuni context --task study</p><p>→ 3 lines, not the vault</p>',
+  '<p class="mini-ui__file">~/Aptuni/Vault/</p><p>profile.jsonl</p><p>memory/*.md</p>',
+  '<p class="mini-ui__file">claim: XGBoost</p><p>level: exposure</p><p class="is-ok">source · time · history</p>',
+  '<p class="mini-ui__file">aptuni setup apply ACTION_ID</p><p>Type APPLY to confirm</p>',
+];
+
 export function aptuni({ site, t, lang, imgs }) {
   const w = t.worlds.aptuni;
   const hero = `<section class="hero hero--split" data-enter aria-labelledby="hero-h">
@@ -192,7 +199,7 @@ export function aptuni({ site, t, lang, imgs }) {
     <div class="hero__media hero__media--ui span-6 start-7">
       <img class="aptuni-art" src="/img/aptuni-icon.svg" alt="" width="700" height="700">
       ${contextCard(w.hero.card, w.switches.modules)}
-      <a class="ly-float" href="${site.links.agensi}" target="_blank" rel="noopener noreferrer"><div class="ly-float__row"><span class="ly-live">Agensi</span><span>${esc(fmtDate('2026-12', lang))}</span></div><div class="ly-float__title">${esc(w.principles.sprint.title)}</div></a>
+      <div class="ly-float"><div class="ly-float__row"><span class="ly-live">Agensi</span><span>${esc(fmtDate('2026-12', lang))}</span></div><div class="ly-float__title">${esc(w.principles.sprint.title)}</div></div>
     </div>
   </div></div>
 </section>`;
@@ -212,8 +219,8 @@ export function aptuni({ site, t, lang, imgs }) {
   const rules = `<section class="section" id="principles" aria-labelledby="principles-h">
   <div class="wrap stack-6">
     <div class="section-head"><h2 id="principles-h">${esc(p.h2)}</h2></div>
-    <div class="grid">${p.cards.map((c) => `<article class="card card--panel span-3"><h3>${esc(c.h3)}</h3><p>${esc(c.p)}</p></article>`).join('')}</div>
-    <div class="sprint"><div><p class="t-label">Agensi</p><h3>${esc(p.sprint.title)}</h3><p>${esc(p.sprint.p)}</p></div><code class="sprint__cmd">uv tool install aptuni</code><div class="btn-row"><a class="btn btn--secondary" href="${site.links.agensi}" target="_blank" rel="noopener noreferrer">${esc(p.sprint.link)}</a><a class="link" href="${site.links.pypi}" target="_blank" rel="noopener noreferrer">${esc(p.sprint.pypi)}</a></div></div>
+    <div class="grid">${p.cards.map((c, i) => `<article class="card card--open span-3"><div class="panel panel--ui"><div class="mini-ui ui ui-snippet" aria-hidden="true">${SNIPPETS[i]}</div></div><h3>${esc(c.h3)}</h3><p>${esc(c.p)}</p></article>`).join('')}</div>
+    <div class="sprint card card--panel"><div><p class="t-label">Agensi</p><h3>${esc(p.sprint.title)}</h3><p>${esc(p.sprint.p)}</p></div><code class="sprint__cmd">uv tool install aptuni</code><div class="btn-row"><a class="btn btn--secondary" href="${site.links.agensi}" target="_blank" rel="noopener noreferrer">${esc(p.sprint.link)}</a><a class="link" href="${site.links.pypi}" target="_blank" rel="noopener noreferrer">${esc(p.sprint.pypi)}</a></div></div>
   </div>
 </section>`;
   return join(hero, why, sw, rules);

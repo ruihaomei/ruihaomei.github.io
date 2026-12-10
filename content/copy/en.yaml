@@ -243,6 +243,7 @@ worlds:
             - { name: Lumbar disc recurrence risk with domain-shift correction, detail: "Granted invention patent ZL 2026 1 0750651.5 · second inventor" }
             - { name: Reproducibility package for the Measurement paper, detail: "Zenodo, code and measured spectra", href: doi_zenodo, link: Get the package }
             - { name: Three registered software copyrights, detail: Principal contributor on two }
+      fig_alt: Fan chart of Monte Carlo completion times for the Earth–Moon logistics plan
   industry:
     hero:
       h1: Data work in industry and a lab

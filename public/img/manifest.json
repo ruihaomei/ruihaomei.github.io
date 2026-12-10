@@ -103,6 +103,16 @@
   ],
   "src": "assets-src/research/sic-finesse-bias.png"
  },
+ "fig-lunar-cone": {
+  "w": 3858,
+  "h": 1451,
+  "widths": [
+   800,
+   1400,
+   2400
+  ],
+  "src": "assets-src/research/lunar-mc-cone.png"
+ },
  "fig-lunar-fraction": {
   "w": 2357,
   "h": 1451,

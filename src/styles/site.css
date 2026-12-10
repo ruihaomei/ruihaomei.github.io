@@ -345,3 +345,30 @@ html[data-lens="hiring"] .footer p.topics[data-lens-show="hiring"], html[data-le
 .honours__photo { position: relative; overflow: hidden; }
 .honours__photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 639px) { .only-phone.panel--stage { min-height: 0; padding: var(--s-4); } .only-phone .viz { max-width: 300px; } }
+
+/* ---------- world pages after the checker pass */
+.nav__item--lang { display: none; }
+@media (max-width: 639px) { .nav.is-open .nav__item--lang { display: block; } }
+@media (max-width: 359px) { .nav__actions .btn { display: none; } #reform, #tools, #industry { --hm: 2; } }
+.sw__input { appearance: none; -webkit-appearance: none; position: relative; width: 52px; height: 30px; margin: 0; flex: none; border-radius: 999px; background: var(--line-strong); cursor: pointer; transition: background-color .2s; opacity: 1; }
+.sw__input::before { content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: var(--bg); transition: transform .2s var(--ease, ease); }
+.sw__input:checked { background: var(--accent); }
+.sw__input:checked::before { transform: translateX(22px); }
+.sw__input:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }
+.hero--centred .hero__lead { color: color-mix(in oklab, var(--ink) 90%, var(--bg)); }
+.rwin { background: var(--bg); }
+.rwin__v { color: color-mix(in oklab, var(--ink) 72%, var(--bg)); }
+.out-fig { margin: var(--s-6) 0 0; background: #fff; border-radius: 12px; overflow: hidden; }
+.out-fig img { width: 100%; height: auto; display: block; }
+.hero__media--ui .ctx-win { max-width: min(460px, 100%); }
+.steps li { display: block; }
+.steps li::before { display: inline-grid; width: 28px; height: 28px; margin-bottom: var(--s-2); }
+.sprint.card { gap: var(--s-6); }
+.hero__art > .term { width: 100%; min-height: 520px; }
+@media (max-width: 639px) {
+  .hero-facts { flex-wrap: wrap; }
+  .hero-facts dd { overflow-wrap: anywhere; }
+  .hero__art > .term { min-height: 0; }
+}
+/* the interference effect's still fallback: a captured frame of the shader, under the canvas */
+.hero--centred .hero__window { background: url("/img/interference-still.webp") center top / cover no-repeat, var(--surface); }

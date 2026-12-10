@@ -100,6 +100,7 @@ export function nav({ site, t, lang, current, pagePath }) {
         </div>
       </div>
       ${['industry', 'tools', 'aptuni', 'lens', 'people'].map(word).join('\n      ')}
+      <div class="nav__item nav__item--lang"><a class="nav__link" href="${otherPath}" hreflang="${other === 'zh' ? 'zh-CN' : 'en'}" lang="${other === 'zh' ? 'zh-CN' : 'en'}">${esc(t.common.lang_switch)}</a></div>
     </nav>
     <div class="nav__actions">
       <a class="nav__link nav__lang" href="${otherPath}" hreflang="${other === 'zh' ? 'zh-CN' : 'en'}" lang="${other === 'zh' ? 'zh-CN' : 'en'}" aria-label="${esc(t.common.lang_switch_label)}">${esc(t.common.lang_switch)}</a>

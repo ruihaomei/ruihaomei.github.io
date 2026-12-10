@@ -243,6 +243,7 @@ worlds:
             - { name: 基于域偏移校正的腰椎间盘突出复发风险预测方法, detail: "授权发明专利 ZL 2026 1 0750651.5 · 第二发明人" }
             - { name: Measurement 论文复现包, detail: "Zenodo，含代码与实测光谱", href: doi_zenodo, link: 获取复现包 }
             - { name: 3 项登记软件著作权, detail: 其中 2 项为主要贡献人 }
+      fig_alt: 地月物流方案蒙特卡洛完工时间的扇形图
   industry:
     hero:
       h1: 业界实习与科研助理

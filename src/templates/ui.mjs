@@ -22,7 +22,7 @@ export function terminal({ site, t, lang, imgs, id }) {
 }
 
 export function switches({ t, id, lang = 'en' }) {
-  const toggles = t.modules.map((m, i) => `<label class="sw" for="${id}-${m.id}"><input type="checkbox" role="switch" id="${id}-${m.id}" data-module="${m.id}" checked><span class="sw__track" aria-hidden="true"></span><span class="sw__label">${esc(m.label)}</span></label>`).join('');
+  const toggles = t.modules.map((m, i) => `<label class="sw" for="${id}-${m.id}"><input class="sw__input" type="checkbox" role="switch" id="${id}-${m.id}" data-module="${m.id}" checked><span class="sw__label">${esc(m.label)}</span></label>`).join('');
   const lines = t.modules.map((m) => `<li data-for="${m.id}"><span class="ctx__k">${esc(m.label)}</span><span class="ctx__v">${esc(m.line)}</span></li>`).join('');
   return `<div class="grid switches" data-switches id="${id}">
   <div class="card card--panel span-5 sw-card"><p class="t-label sw-head"><img src="/img/aptuni-icon.svg" alt="Aptuni logo" width="40" height="40">Aptuni</p><div class="sw-list ui ui-switches" role="group" aria-label="${lang === 'zh' ? 'Aptuni 模块' : 'Aptuni modules'}">${toggles}</div><p class="sw-note">${esc(t.h2_muted)}</p></div>
@@ -48,7 +48,7 @@ export function flipCard({ t, id, compact = false }) {
 }
 
 export function contextCard(c, modules) {
-  return `<div class="ctx-win" role="img" aria-label="${esc(c.title)}: ${esc(c.task)}">
+  return `<div class="ctx-win ui ui-context" role="img" aria-label="${esc(c.title)}: ${esc(c.task)}">
   <div class="kpi__bar" aria-hidden="true"><span class="term__dots"><i></i><i></i><i></i></span><span>aptuni · ${esc(c.title)}</span></div>
   <p class="ctx-win__task" aria-hidden="true">${esc(c.task)}</p>
   <ul class="ctx" aria-hidden="true">${modules.map((m) => `<li><span class="ctx__k">${esc(m.label)}</span><span class="ctx__v">${esc(m.line)}</span><span class="ctx__src">${esc(c.src)}</span></li>`).join('')}</ul>
