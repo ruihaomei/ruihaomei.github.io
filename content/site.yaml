@@ -28,7 +28,7 @@ links:
 
 # GoatCounter (cookie-free page counts). Create a site at goatcounter.com, then put its code here,
 # e.g. "ruihaomei" for https://ruihaomei.goatcounter.com. Empty = no analytics script on the page.
-goatcounter: ""
+goatcounter: "ruihao"
 
 # The line map: one main line and five branches. `from` is the month the line starts (YYYY-MM).
 # `colour` is the line on the map and the world's accent; `lens` orders the home page per reader.
