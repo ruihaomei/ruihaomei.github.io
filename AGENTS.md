@@ -49,7 +49,7 @@ assets-src/                source pictures (ASSET_SOURCES.md)
 cv-src/                    LaTeX for the web CVs (cv-src/README.md)
 scripts/                   build, dev, check, images, fonts, copy-diff, copy-set, sheet (contact sheet)
 writer/                    optional Gemini writer harness
-docs/                      plan, UPDATE_GUIDE.md (recipes), DECISIONS.md
+docs/                      plan, UPDATE_GUIDE.md (recipes), HOSTING.md (deploy, analytics, moving host), DECISIONS.md
 .taste-skill/              design gate state (deal history, waivers); not site content
 ```
 

@@ -98,6 +98,8 @@ Share links: `https://ruihaomei.github.io/?lens=hiring`, `?lens=build`.
 
 ## 7. Turn on analytics
 
+Analytics is on (GoatCounter code `ruihao`). How it is wired, how to verify it and how to move it with the site: `docs/HOSTING.md`. The steps below are for a fresh setup.
+
 1. Create a site at goatcounter.com (free, no cookies; the owner can hand the browser steps to Codex) and pick its code, for example `ruihaomei` for `https://ruihaomei.goatcounter.com`.
 2. Set `goatcounter: "ruihaomei"` in `content/site.yaml`. `src/templates/layout.mjs` then adds the GoatCounter script (`https://gc.zgo.at/count.js`, posting to `https://<code>.goatcounter.com/count`) to every page. An empty string means no script.
 3. Merge to `main`. Page counts appear in the GoatCounter dashboard.
