@@ -11,13 +11,21 @@ Two assumptions the host must meet:
 1. **The site sits at the domain root.** Every internal link and asset starts with `/` (`/css/site.css`, `/zh/research/`). Serving it under a sub-path (`example.com/ruihao/`) breaks it. Use a root domain or subdomain.
 2. **Directory URLs resolve to `index.html`.** `/research/` must serve `dist/research/index.html`. Static hosts do this by default.
 
-## Current setup: GitHub Pages
+## English entrance: GitHub Pages
 
 - Repo `ruihaomei/ruihaomei.github.io`. Pages source: GitHub Actions.
 - `.github/workflows/deploy.yml` runs on every push to `main`: `npm ci` → `npm run build` → `node scripts/check.mjs` → upload `dist/` → deploy. A failed check means nothing deploys.
 - The workflow uses only Node 22 and `npm ci`, so the same steps run on any CI.
 - Check a deploy: `gh run list --limit 1`, `gh run watch <id>`, then `curl -s -o /dev/null -w '%{http_code}' https://ruihaomei.github.io/zh/`.
 - Sibling sites on the same domain, served from other repos: `/vibeswitch/` and `/her-vengeance/` (`site.yaml` `links.vibeswitch_site`, `links.her_vengeance`). Never use those paths here.
+
+## Chinese entrance: Oray Drop
+
+- Share `https://ruihaomei.gicp.fun/` as the Chinese-first entrance. Its English homepage is `/en/index.html`. The assigned fallback subdomain is `https://wiiygd.gicp.fun/`. The short URL under `gicp.fun/s/` does not resolve root-relative assets.
+- After GitHub Pages deploys from `main`, the workflow checks the site and runs `npm run deploy:drop`. It packages a copy of `dist/` with a Chinese homepage and explicit `index.html` links, then updates the existing Drop resource in place. The shared source stays in the GitHub repo. The Drop volume and request limits depend on the account's plan.
+- One-time CI setup: add a file-hosting API key as the repository secret `ORAY_DROP_API_KEY` and rerun **Deploy to GitHub Pages** on `main`. If the secret is absent, the Drop job reports that it skipped the update. Keep the key out of the repository and deployment artifacts.
+- For a local update, run `npm run check` and then `npm run deploy:drop` with `ORAY_DROP_API_KEY` supplied securely in the environment. To create a ZIP without publishing, run `npm run deploy:drop -- --prepare-only` after the check. Keep the same Drop resource to preserve its links and any custom prefix.
+- Verify the Chinese homepage, English switch, one interior page and a CV PDF on the live subdomain. Confirm that the shared GoatCounter dashboard shows visits prefixed with `drop/`.
 
 ## Analytics: GoatCounter
 
@@ -29,7 +37,7 @@ Two assumptions the host must meet:
   1. `curl -s <origin>/ | grep -o 'data-goatcounter="[^"]*"'` and the same for `/zh/` both print the count URL.
   2. Open `/` and `/zh/` in a browser (an ad blocker hides the visit; use a clean profile).
   3. Within a few minutes the dashboard lists both paths.
-- **Count a new host too:** GoatCounter counts whatever origin loads the script; it needs no change for a new domain. To keep two hosts apart, add a second site in GoatCounter and use its code on the new host.
+- **Count both hosts:** GitHub Pages records paths such as `/` and `/zh`. Drop uses the same endpoint and labels its paths with `drop/`, so both appear in the same dashboard without merging their page rows.
 - **Delegating the browser part:** Codex (or any agent with browser control) can run the dashboard steps in the owner's logged-in browser. It enters no password, stops at captchas, email checks or payment, and only reads the site code or the visit list. Changing `site.yaml`, checking, pushing and verifying follow the normal workflow.
 - **Changing provider** (Plausible, Umami, Cloudflare Web Analytics): replace the GoatCounter tag in `layout.mjs` `head()` with the provider's one tag, keyed by a new `site.yaml` field, and update this section. Choose a cookie-free provider, or the site needs a consent banner.
 

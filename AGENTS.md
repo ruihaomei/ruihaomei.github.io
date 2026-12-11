@@ -60,7 +60,7 @@ Pages (PAGES in scripts/build.mjs): `/`, `/research/`, `/industry/`, `/open-sour
 1. Branch from `main`.
 2. Make the change. Most updates touch only content/; recipes are in `docs/UPDATE_GUIDE.md` (a new branch: section 4; palettes: section 9; routine maintenance: section 10).
 3. `npm run check` passes; look at the pages with `npm run dev`. After layout or style changes, also run the design gate.
-4. Open a PR and merge it to `main`. GitHub Actions (`.github/workflows/deploy.yml`) builds, runs check.mjs and deploys.
+4. Open a PR and merge it to `main`. GitHub Actions (`.github/workflows/deploy.yml`) builds, checks and deploys GitHub Pages, then updates the existing Chinese-first Drop resource when its repository secret is configured. Verify both hosts as described in `docs/HOSTING.md`.
 5. Tag each release `vYYYY.MM.DD` (for example `git tag v2026.12.10 && git push origin v2026.12.10`).
 
 ## Where copy comes from

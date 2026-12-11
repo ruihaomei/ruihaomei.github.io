@@ -165,4 +165,4 @@ Line colours (`site.yaml`, drawn on white): research `#0593C6`, industry `#0E9F6
    - Email buttons (`src/fx/email.ts`): any `mailto:` click copies the address and opens a card with the address and an "Open mail app" link, because many readers have no mail app set up.
    - Reader lens (`src/fx/lens.ts`): the buttons reorder the branch sections, rewrite the order note under them and light the first two lines on the map for a moment.
    - Line map hint (`home.lines.hint`, `hint_touch`): tells readers to hover stations and click line names.
-5. Ship: PR to `main` (or a push to `main` when the owner asks), wait for the deploy action, open the live `/` and `/zh/`, tag `vYYYY.MM.DD`.
+5. Ship via PR to `main` (or push to `main` when the owner asks). Wait for GitHub Pages and the Drop update, then check both language switches on both hosts and tag `vYYYY.MM.DD`. If the Drop job reports missing credentials, follow the setup in [Hosting and analytics](HOSTING.md#chinese-entrance-oray-drop).

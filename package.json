@@ -10,7 +10,8 @@
     "preview": "node scripts/dev.mjs --no-build",
     "images": "node scripts/images.mjs",
     "fonts": "node scripts/fonts.mjs",
-    "check": "node scripts/build.mjs && node scripts/check.mjs"
+    "check": "node scripts/build.mjs && node scripts/check.mjs",
+    "deploy:drop": "node scripts/deploy-drop.mjs"
   },
   "devDependencies": {
     "esbuild": "^0.25.0",

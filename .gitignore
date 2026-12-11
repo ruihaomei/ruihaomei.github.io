@@ -1,5 +1,6 @@
 node_modules/
 dist/
+.hsk/
 .DS_Store
 .taste-skill/chrome-*/
 .taste-skill/gate/
