@@ -42,3 +42,35 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  deploy-drop:
+    needs: deploy
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - id: credentials
+        name: Check Drop credentials
+        env:
+          ORAY_DROP_API_KEY: ${{ secrets.ORAY_DROP_API_KEY }}
+        run: |
+          if [ -z "$ORAY_DROP_API_KEY" ]; then
+            echo "::warning::Drop update skipped. Set the ORAY_DROP_API_KEY repository secret."
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.credentials.outputs.ready == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.credentials.outputs.ready == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - if: steps.credentials.outputs.ready == 'true'
+        run: npm ci && npm run check
+      - name: Update Chinese site in place
+        if: steps.credentials.outputs.ready == 'true'
+        env:
+          ORAY_DROP_API_KEY: ${{ secrets.ORAY_DROP_API_KEY }}
+        run: npm run deploy:drop
