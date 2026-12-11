@@ -33,12 +33,12 @@ goatcounter: ""
 # The line map: one main line and five branches. `from` is the month the line starts (YYYY-MM).
 # `colour` is the line on the map and the world's accent; `lens` orders the home page per reader.
 lines:
-  - { id: research, slug: research, colour: "#C29A77", from: 2023-09, main: true }
-  - { id: industry, slug: industry, colour: "#4FB286", from: 2024-07 }
-  - { id: people, slug: people, colour: "#D9774B", from: 2024-09 }
-  - { id: lens, slug: lens, colour: "#E5484D", from: 2025-09 }
-  - { id: tools, slug: open-source, colour: "#F2C14E", from: 2026-06 }
-  - { id: aptuni, slug: aptuni, colour: "#45C9CA", from: 2026-09 }
+  - { id: research, slug: research, colour: "#0593C6", from: 2023-09, main: true }
+  - { id: industry, slug: industry, colour: "#0E9F6E", from: 2024-07 }
+  - { id: people, slug: people, colour: "#E0613B", from: 2024-09 }
+  - { id: lens, slug: lens, colour: "#C2253F", from: 2025-09 }
+  - { id: tools, slug: open-source, colour: "#E8A600", from: 2026-06 }
+  - { id: aptuni, slug: aptuni, colour: "#17345B", from: 2026-09 }
 
 # Reader lenses: the order of the branch sections on the home page and which CV the button opens.
 lenses:

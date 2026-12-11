@@ -1,8 +1,11 @@
+/* Open source. Main 70%: sunflower (base, a light page). Neutral 25%: paper (.ground-surface) and the
+   navy close (.ground-inverse). Accent 5%: cobalt, the home colour, on buttons and links. */
 :root {
-  --p-bg: #0c0d0c; --p-surface: #141614; --p-ink: #e9ede6; --p-muted: #838682;
-  --p-accent: #f2c14e; --p-accent-ink: #0c0d0c; --p-action: #f2c14e; --p-action-ink: #0c0d0c;
-  --p-inv-bg: #e9ede6; --p-inv-surface: #d7dbd4; --p-inv-ink: #0c0d0c; --p-inv-muted: #555754;
-  --p-inv-accent: #0c0d0c; --p-inv-accent-ink: #e9ede6; --p-inv-action: #0c0d0c; --p-inv-action-ink: #e9ede6;
+  --p-bg: #ffc83d; --p-surface: #f7f6f2; --p-ink: #10183a; --p-muted: #5a4a1a;
+  --p-accent: #1b48cc; --p-accent-ink: #ffffff; --p-action: #1b48cc; --p-action-ink: #ffffff;
+  --p-inv-bg: #10183a; --p-inv-surface: #1b2550; --p-inv-ink: #f7f6f2; --p-inv-muted: #b3b9cf;
+  --p-inv-accent: #ffc83d; --p-inv-accent-ink: #10183a; --p-inv-action: #ffc83d; --p-inv-action-ink: #10183a;
+  --ground-bg: #f7f6f2; --ground-surface: #ffffff; --ground-ink: #10183a; --ground-muted: #55596a; --ground-accent: #1b48cc;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;

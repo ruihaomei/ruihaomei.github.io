@@ -1,8 +1,11 @@
+/* Aptuni keeps its own brand colours. Main 70%: Aptuni's light ground (base). Neutral 25%: navy bands
+   (.ground-inverse: why it exists, the close). Accent 5%: Aptuni blue on light, a brighter cyan on navy. */
 :root {
-  --p-bg: #f4f7f8; --p-surface: #e8ecf0; --p-ink: #17345b; --p-muted: #536a88;
-  --p-accent: #1f8fc3; --p-accent-ink: #111111; --p-action: #1f8fc3; --p-action-ink: #111111;
-  --p-inv-bg: #17345b; --p-inv-surface: #254066; --p-inv-ink: #f4f7f8; --p-inv-muted: #a1aec0;
-  --p-inv-accent: #1f8fc3; --p-inv-accent-ink: #111111; --p-inv-action: #1f8fc3; --p-inv-action-ink: #111111;
+  --p-bg: #f4f7f8; --p-surface: #e6edf2; --p-ink: #17345b; --p-muted: #536a88;
+  --p-accent: #1f8fc3; --p-accent-ink: #ffffff; --p-action: #17345b; --p-action-ink: #f4f7f8;
+  --p-inv-bg: #17345b; --p-inv-surface: #1f4170; --p-inv-ink: #f4f7f8; --p-inv-muted: #b4c1d3;
+  --p-inv-accent: #4cc9f0; --p-inv-accent-ink: #0e2240; --p-inv-action: #4cc9f0; --p-inv-action-ink: #0e2240;
+  --ground-bg: #d6e6f1; --ground-surface: #eef5fa; --ground-ink: #17345b; --ground-muted: #4a6382; --ground-accent: #18709b;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;

@@ -1,0 +1,21 @@
+/* Home, CV, 404 (the owner's chosen set: Sky Blue #0593C6, White #FCFFFF, Hot Pink #D83995).
+   Main 70%: sky blue. Text grounds use a light sky of the same hue so navy text stays readable
+   (#0593C6 itself is 3.5:1 with white); the pure sky blue draws the main line, the hero glow and figures.
+   Neutral 25%: white sections and cards (.ground-surface, cards), the deep-sky close (.ground-inverse).
+   Accent 5%: hot pink, on buttons, pressed states and dots only (#cc2f86 where it carries white text). */
+:root {
+  --p-bg: #8acde6; --p-surface: #fcffff; --p-ink: #062b3f; --p-muted: #24526a;
+  --p-accent: #d83995; --p-accent-ink: #ffffff; --p-action: #cc2f86; --p-action-ink: #ffffff;
+  --p-inv-bg: #063a55; --p-inv-surface: #0a4a6b; --p-inv-ink: #fcffff; --p-inv-muted: #a9cfe0;
+  --p-inv-accent: #f06bae; --p-inv-accent-ink: #062b3f; --p-inv-action: #cc2f86; --p-inv-action-ink: #ffffff;
+  --ground-bg: #ddf1f9; --ground-surface: #fcffff; --ground-ink: #062b3f; --ground-muted: #3e5f70; --ground-accent: #0478a6;
+  --sky: #0593c6; --pink: #d83995;
+  --font-display: "Instrument Sans", system-ui, sans-serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: -0.028em;
+  --display-tracking-xl: -0.036em;
+  --display-stretch: 96%;
+  --ly-scale: 1.04;
+}

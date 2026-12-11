@@ -8,9 +8,11 @@ import { initSwitches } from './switches';
 import { initFlip } from './flip';
 import { initSpotlight } from './spotlight';
 import { initInterference } from './interference';
+import { initEmail } from './email';
 
 const run = () => {
   initLens();
+  initEmail();
   document.querySelectorAll<HTMLElement>('[data-linemap]').forEach(initLineMap);
   document.querySelectorAll<HTMLElement>('[data-terminal]').forEach(initTerminal);
   document.querySelectorAll<HTMLElement>('[data-switches]').forEach(initSwitches);

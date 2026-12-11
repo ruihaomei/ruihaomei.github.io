@@ -1,8 +1,11 @@
+/* Industry. Main 70%: emerald (base). Neutral 25%: paper (.ground-inverse), mint lit ground.
+   Accent 5%: gold, only on emerald. */
 :root {
-  --p-bg: #f6f5f1; --p-surface: #e9e8e5; --p-ink: #16181a; --p-muted: #626363;
-  --p-accent: #1e7a4f; --p-accent-ink: #f6f5f1; --p-action: #1e7a4f; --p-action-ink: #f6f5f1;
-  --p-inv-bg: #16181a; --p-inv-surface: #232426; --p-inv-ink: #f6f5f1; --p-inv-muted: #989897;
-  --p-inv-accent: #1e7a4f; --p-inv-accent-ink: #f6f5f1; --p-inv-action: #1e7a4f; --p-inv-action-ink: #f6f5f1;
+  --p-bg: #065f43; --p-surface: #05533a; --p-ink: #ffffff; --p-muted: #ddf3ea;
+  --p-accent: #ffcf4a; --p-accent-ink: #10183a; --p-action: #ffcf4a; --p-action-ink: #10183a;
+  --p-inv-bg: #f7f6f2; --p-inv-surface: #ecebe5; --p-inv-ink: #10183a; --p-inv-muted: #586079;
+  --p-inv-accent: #065f43; --p-inv-accent-ink: #ffffff; --p-inv-action: #065f43; --p-inv-action-ink: #ffffff;
+  --ground-bg: #d8efe5; --ground-surface: #f3faf6; --ground-ink: #10183a; --ground-muted: #4a5b55; --ground-accent: #0b7a57;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;

@@ -31,6 +31,7 @@ common:
     build: [ "How Aptuni keeps personal context private", "Designing plugins for Claude Code and Codex", "Reproducible research repositories" ]
   lens_label: Read this page as
   lenses: { research: Admissions, hiring: Hiring, build: Builders }
+  lens_note: "Sections below, in this order:"
   line_names:
     research: Research
     industry: Industry
@@ -115,6 +116,8 @@ home:
     h2: My work as a line map. Research is the main line.
     h2_muted: Each branch has its own page.
     map_label: A line map of Ruihao Mei's work from 2023 to 2027, one line per area
+    hint: Hover over a station to see what happened there. Click a line's name to open its page.
+    hint_touch: Tap a line to open its page.
     stats:
       - { value: "4", label: "first-author manuscripts, two published" }
       - { value: "2", label: "granted invention patents, both in 2026" }

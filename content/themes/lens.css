@@ -1,8 +1,11 @@
+/* Lens and film. Main 70%: darkroom cherry (base), the safelight red photographs sit well on.
+   Neutral 25%: paper (.ground-inverse), ivory lit ground. Accent 5%: amber, only on cherry. */
 :root {
-  --p-bg: #0b0a0a; --p-surface: #141212; --p-ink: #efe7da; --p-muted: #86817a;
-  --p-accent: #e5484d; --p-accent-ink: #0b0a0a; --p-action: #e5484d; --p-action-ink: #0b0a0a;
-  --p-inv-bg: #efe7da; --p-inv-surface: #dcd5c9; --p-inv-ink: #0b0a0a; --p-inv-muted: #56534f;
-  --p-inv-accent: #e5484d; --p-inv-accent-ink: #0b0a0a; --p-inv-action: #e5484d; --p-inv-action-ink: #0b0a0a;
+  --p-bg: #6b1623; --p-surface: #5a121d; --p-ink: #f7efe3; --p-muted: #dcc8b8;
+  --p-accent: #ffb547; --p-accent-ink: #2a1216; --p-action: #ffb547; --p-action-ink: #2a1216;
+  --p-inv-bg: #f7f6f2; --p-inv-surface: #ecebe5; --p-inv-ink: #2a1216; --p-inv-muted: #6b5752;
+  --p-inv-accent: #a3203a; --p-inv-accent-ink: #ffffff; --p-inv-action: #6b1623; --p-inv-action-ink: #f7efe3;
+  --ground-bg: #efe5d6; --ground-surface: #f8f2e9; --ground-ink: #2a1216; --ground-muted: #6b5550; --ground-accent: #a3203a;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;

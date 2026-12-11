@@ -70,12 +70,10 @@ To replace a picture in place, keep the name, put the new file at the JOBS path 
 
 Example: id `music`, page `/music/`. A new line needs all of these:
 
-1. **Line.** `content/site.yaml` `lines`: `- { id: music, slug: music, colour: "#3E7CB1", from: 2027-01 }`. `colour` is the line on the map and the world's accent. The page path itself comes from steps 5 and 6; keep `slug` equal to it.
+1. **Line.** `content/site.yaml` `lines`: `- { id: music, slug: music, colour: "#3E7CB1", from: 2027-01 }`. `colour` is the line on the map (on white), the underline of the branch's mark on the home page and the colour of its name in the lens note. Pick a hue none of the six lines uses (section 9 lists them) and dark enough to read as a line on white. The page path itself comes from steps 5 and 6; keep `slug` equal to it.
 2. **Lane.** `src/templates/linemap.mjs` `LANE`: give `music` a y position. Current lanes: industry 38, people 94, (main line 150), aptuni 206, tools 254, lens 302, in a viewBox 336 high (`H`). A line without a lane is drawn at y 340, below the map, so re-space the lanes or raise `H`.
-3. **Theme.** Run
-   `node ~/.claude/skills/design-taste-frontend/scripts/start.mjs brand --page software --bg "#..." --ink "#..." --accent "#..." --type instrument --radius soft`
-   and save only the printed `:root { ... }` block as `content/themes/music.css`. The build loads every file in `content/themes/` by its file name. No purple (plan, section 7).
-4. **Template.** Add `export function music({ site, t, lang, imgs, events })` to `src/templates/worlds.mjs`, returning the page's sections; the hero's heading is `<h1 id="hero-h">`. Reuse `lib.mjs`, `ui.mjs` and `viz.mjs`. World-specific CSS goes in `src/styles/site.css` under `[data-world="music"]`.
+3. **Theme.** Write `content/themes/music.css` by hand on the 70/25/5 pattern of section 9: copy the world file whose tone is closest (a deep main colour with white text: `industry.css`; a light main colour with dark text: `tools.css`), change the hex values, and keep every token name. Run `node scripts/contrast.mjs music` until it prints `all pairs pass`. The build loads every file in `content/themes/` by its file name. No purple or lavender in a world's own palette (hot pink on the home page is the owner's choice).
+4. **Template.** Add `export function music({ site, t, lang, imgs, events })` to `src/templates/worlds.mjs`, returning the page's sections; the hero's heading is `<h1 id="hero-h">`. Give the one or two text-heavy sections the neutral ground class (section 9: `ground-inverse` on a deep-main world, `ground-surface` on a light-main world); every other section stays on the main ground. Reuse `lib.mjs`, `ui.mjs` and `viz.mjs`. World-specific CSS goes in `src/styles/site.css` under `[data-world="music"]`.
 5. **Page.** Add to `PAGES` in `scripts/build.mjs`:
    ```js
    ['music', '/music/', 'music', 'music', 'music', [], 'hero split; palette brand (#bg, #ink, #accent)', W.music],
@@ -100,7 +98,7 @@ Share links: `https://ruihaomei.github.io/?lens=hiring`, `?lens=build`.
 
 ## 7. Turn on analytics
 
-1. Create a site at goatcounter.com (free, no cookies) and pick its code, for example `ruihaomei` for `https://ruihaomei.goatcounter.com`.
+1. Create a site at goatcounter.com (free, no cookies; the owner can hand the browser steps to Codex) and pick its code, for example `ruihaomei` for `https://ruihaomei.goatcounter.com`.
 2. Set `goatcounter: "ruihaomei"` in `content/site.yaml`. `src/templates/layout.mjs` then adds the GoatCounter script (`https://gc.zgo.at/count.js`, posting to `https://<code>.goatcounter.com/count`) to every page. An empty string means no script.
 3. Merge to `main`. Page counts appear in the GoatCounter dashboard.
 
@@ -119,3 +117,50 @@ Share links: `https://ruihaomei.github.io/?lens=hiring`, `?lens=build`.
 ## Line breaks in headlines
 
 In `home.hero.h1` a `|` marks where the line may break (rendered as `<br>`). The Chinese headline uses it (`我做经得起|检验的模型。`) so that a two-character word is never split at the line end. English needs none.
+
+## 9. Palettes: 70 / 25 / 5
+
+Every page follows one rule: **70% main colour** sets the mood (the page ground and most sections), **25% neutral** keeps it clean and readable (white or paper sections, cards, the lit ground behind UI, the close), **5% accent** is the only bright pop (buttons, pressed states, dots, one figure colour). Unity comes from what every world shares: the same type, layout, white/paper neutral and navy-family ink; only the main colour and the accent change per world, and the main colour matches the world's line on the map.
+
+| Theme file | Pages | Main 70% | Neutral 25% | Accent 5% |
+|---|---|---|---|---|
+| `home.css` | `/`, `/cv/`, `/404/` | light sky `#8acde6` (pure Sky Blue `#0593c6` for the main line, glow, figures) | White `#fcffff`; deep sky `#063a55` close | Hot Pink `#d83995` (`#cc2f86` under white text) |
+| `research.css` | `/research/` | cobalt `#1b48cc` | paper `#f7f6f2` | lime `#d4ff3a` |
+| `industry.css` | `/industry/` | emerald `#065f43` | paper | gold `#ffcf4a` |
+| `tools.css` | `/open-source/` | sunflower `#ffc83d` | paper; navy `#10183a` close | cobalt `#1b48cc` |
+| `aptuni.css` | `/aptuni/` | Aptuni's light `#f4f7f8` (its own brand, kept) | navy `#17345b` bands | Aptuni blue `#1f8fc3`, cyan `#4cc9f0` on navy |
+| `lens.css` | `/lens/` | darkroom cherry `#6b1623` (photographs sit well on it) | paper | amber `#ffb547` |
+| `people.css` | `/people/` | terracotta `#983720` | paper | sunshine `#ffd23f` |
+
+Line colours (`site.yaml`, drawn on white): research `#0593C6`, industry `#0E9F6E`, people `#E0613B`, lens `#C2253F`, open source `#E8A600`, Aptuni `#17345B`.
+
+**Tokens.** Each theme sets three grounds and the lit ground. `--p-*` is the base ground (the main colour), `--p-inv-*` the inverse ground, `--p-surface` the card colour, `--ground-*` the lit ground the kit puts behind every UI panel (`data-ground="sand"` on `<html>` reads these). `--fx-tint` (research only) tints the interference shader.
+
+**Which class gives the neutral ground.** It depends on the world's tone (the kit sets `<html data-tone>` from `--p-bg`):
+- Deep main colour with white text (research, industry, lens, people): neutral sections use `ground-inverse` (paper). The close (`footer--dark ground-inverse`) turns a step darker than the main colour by itself.
+- Light main colour with dark text (home, tools, Aptuni): neutral sections use `ground-surface` (white or paper); `ground-inverse` is the dark band and the close.
+
+**Rules that keep it readable.**
+- Body text 7:1 against its ground, captions and labels 4.5:1, button text 4.5:1. `node scripts/contrast.mjs` checks every theme; the design gate checks the rendered page.
+- A saturated colour that fails 7:1 with both white and navy (Sky Blue `#0593c6`, Aptuni blue) never carries text: use a light tint of it as the text ground, or a deeper shade, and keep the pure colour for lines, glows and figures.
+- The accent appears only where it reads: lime and gold only on their deep main colour, never as text on paper. On paper the action is the main colour.
+- No violet or lavender in a world's own palette; a blur of blue and pink turns violet, so the two never share a gradient.
+- Shader stills: after a research palette change, recapture `public/img/interference-still.webp` (the hero window, rwin and nav hidden) and check it has no violet pixels.
+- After a home palette change, remake `public/share.jpg` (the home hero at 1440, 1200x630) and `public/favicon.svg`.
+
+## 10. Routine maintenance
+
+1. **Content only** (a paper, station, award, photo): edit `content/`, then `npm run check`. Look at the page in both languages with `npm run dev`.
+2. **Layout, style or palette:** also run the design gate on the home page and the checker on each changed world page:
+   ```bash
+   node ~/.claude/skills/design-taste-frontend/scripts/gate.mjs --start dist/index.html --root dist --kind software --category "applied mathematics researcher who builds open-source AI tools" --primary "Email Ruihao"
+   node ~/.claude/skills/design-taste-frontend/scripts/gate.mjs dist/index.html
+   node ~/.claude/skills/design-taste-frontend/scripts/consistency.mjs dist/industry/index.html --root dist --quick --widths 1440,390 --profile .taste-skill/chrome-check --page software
+   ```
+   Stop `npm run dev` before screenshots or the gate: its rebuild deletes dist/ mid-shot and the pages come out unstyled.
+3. **Both languages, always:** en.yaml and zh.yaml change in the same commit; the Chinese pages under `/zh/` deploy with the English ones.
+4. **Interactions to keep working** (test them after changes near them):
+   - Email buttons (`src/fx/email.ts`): any `mailto:` click copies the address and opens a card with the address and an "Open mail app" link, because many readers have no mail app set up.
+   - Reader lens (`src/fx/lens.ts`): the buttons reorder the branch sections, rewrite the order note under them and light the first two lines on the map for a moment.
+   - Line map hint (`home.lines.hint`, `hint_touch`): tells readers to hover stations and click line names.
+5. Ship: PR to `main` (or a push to `main` when the owner asks), wait for the deploy action, open the live `/` and `/zh/`, tag `vYYYY.MM.DD`.

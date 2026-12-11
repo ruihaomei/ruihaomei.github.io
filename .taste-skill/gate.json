@@ -1,12 +1,12 @@
 {
- "start": "2026-12-10T18:57:22.237Z",
+ "start": "2026-12-11T03:19:40.944Z",
  "round": 1,
  "idle": 0,
  "errors": 0,
  "status": "pass",
  "history": [
   {
-   "at": "2026-12-10T18:59:59.387Z",
+   "at": "2026-12-11T03:22:19.250Z",
    "mode": "manual",
    "status": "fail",
    "fails": 1,
@@ -15,7 +15,7 @@
    "stopHookActive": false
   },
   {
-   "at": "2026-12-10T19:05:54.146Z",
+   "at": "2026-12-11T03:25:06.745Z",
    "mode": "manual",
    "status": "pass",
    "fails": 0,
@@ -33,15 +33,15 @@
   "category": "applied mathematics researcher who builds open-source AI tools",
   "primary": "Email Ruihao",
   "rounds": 3,
-  "start": "2026-12-10T18:57:22.237Z",
+  "start": "2026-12-11T03:19:40.944Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "76af4aa9ba166d33:d1818f8d",
+ "roundKey": "040ff79944112c6c:d1818f8d",
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "fp": "89eae687ef39a952",
+ "fp": "017b14dfe0c42c13",
  "page": "dist/index.html",
  "found": {
   "fails": [
@@ -107,7 +107,7 @@
    {
     "check": "section-gaps",
     "where": "section#honours / footer#contact",
-    "msg": "204px between these sections, -38% against the median 331px",
+    "msg": "203px between these sections, -39% against the median 331px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440,
@@ -129,7 +129,7 @@
    {
     "check": "copy-length",
     "where": "section#honours \"Honours and awards\"",
-    "msg": "1 section over 90 words a screen outside the UI mocks (\"Honours and awards\" 101); 62 words a screen across the page (622 words in 10 screens): a tech page says it in about 80 or fewer",
+    "msg": "1 section over 90 words a screen outside the UI mocks (\"Honours and awards\" 101); 65 words a screen across the page (650 words in 10 screens): a tech page says it in about 80 or fewer",
     "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
     "widths": [
      1440
@@ -139,11 +139,21 @@
    {
     "check": "button-contrast",
     "where": "div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--secondary \"Download CV\"",
-    "msg": "the button \"Download CV\" (#1f1f1f) stands only 1.15:1 off the ground around it: it reads as part of the ground, or as switched off",
+    "msg": "the button \"Download CV\" (#7fbfd7) stands only 1.16:1 off the ground around it: it reads as part of the ground, or as switched off",
     "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
     "widths": [
      1440,
      390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-caption",
+    "where": "section#lines > div.wrap > p.lm-hint.t-small > span.lm-hint__mouse \"Hover over a station to see what happene\"",
+    "msg": "a muted 14px line of 1 row sits 16px under the drawing (svg): it reads as a caption: \"Hover over a station to see what happene...\"; no caption or description under any image, render or visual (house rule)",
+    "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+    "widths": [
+     1440
     ],
     "from": "consistency"
    },
@@ -255,6 +265,17 @@
     "from": "consistency"
    },
    {
+    "check": "tap-size",
+    "where": "div.span-6.start-7 > p.lens__note.t-small > span.lens__order > a:nth-of-type(1) \"Aptuni\"",
+    "msg": "a 44x35px tap target (and 4 more like it on this screen): under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "button-styles",
     "where": "div.grid.head2 > div.span-6.start-7 > div.lens > button.lens__opt:nth-of-type(1) \"Admissions\"",
     "msg": "on the phone 3 buttons run the full width of their column, but  \"Admissions\" is 126px of 342px: one action in two sizes",
@@ -277,7 +298,7 @@
    {
     "check": "section-gaps",
     "where": "section#aptuni / section#people",
-    "msg": "145px between these sections, -35% against the median 222px",
+    "msg": "145px between these sections, -29% against the median 205px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -287,7 +308,7 @@
    {
     "check": "section-gaps",
     "where": "section#industry / section#lens",
-    "msg": "145px between these sections, -35% against the median 222px",
+    "msg": "145px between these sections, -29% against the median 205px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -297,7 +318,7 @@
    {
     "check": "link-styles",
     "where": "div.wrap > ul.lm-list > li:nth-of-type(1) > a \"Research Dec 2026 · Paper published in M\"",
-    "msg": "text links in 3 looks: border 1px, regular (3, like \"Research Dec 2026 · \"); underline, regular (6, like \"See all research\"); no line, regular (10, like \"Research\")",
+    "msg": "text links in 3 looks: underline, regular (11, like \"Aptuni\"); border 1px, regular (3, like \"Research Dec 2026 · \"); no line, regular (10, like \"Research\")",
     "fix": "give text links one look wherever they sit: one underline, one weight",
     "widths": [
      390
@@ -316,7 +337,7 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 150,
+   "consistency": 152,
    "layout": 6
   }
  },
@@ -340,6 +361,6 @@
    "reason": "copy.md asks card titles to be a verb plus an object; these card titles name what each research project did, and their h2 names the section (research projects)"
   }
  ],
- "warnCount": 24,
- "at": "2026-12-10T19:05:54.146Z"
+ "warnCount": 26,
+ "at": "2026-12-11T03:25:06.746Z"
 }

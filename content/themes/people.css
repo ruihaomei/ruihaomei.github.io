@@ -1,8 +1,11 @@
+/* People. Main 70%: terracotta (base). Neutral 25%: paper (.ground-inverse), cream lit ground.
+   Accent 5%: sunshine yellow, only on terracotta. */
 :root {
-  --p-bg: #f5efe6; --p-surface: #eae3da; --p-ink: #2a211b; --p-muted: #6a625a;
-  --p-accent: #b8562f; --p-accent-ink: #ffffff; --p-action: #b8562f; --p-action-ink: #ffffff;
-  --p-inv-bg: #2a211b; --p-inv-surface: #362d27; --p-inv-ink: #f5efe6; --p-inv-muted: #a19a91;
-  --p-inv-accent: #b8562f; --p-inv-accent-ink: #ffffff; --p-inv-action: #b8562f; --p-inv-action-ink: #ffffff;
+  --p-bg: #983720; --p-surface: #85301c; --p-ink: #ffffff; --p-muted: #fdebe2;
+  --p-accent: #ffd23f; --p-accent-ink: #2a1a12; --p-action: #ffd23f; --p-action-ink: #2a1a12;
+  --p-inv-bg: #f7f6f2; --p-inv-surface: #ecebe5; --p-inv-ink: #2a1a12; --p-inv-muted: #6a5d55;
+  --p-inv-accent: #b4472b; --p-inv-accent-ink: #ffffff; --p-inv-action: #b4472b; --p-inv-action-ink: #ffffff;
+  --ground-bg: #f6e6d8; --ground-surface: #fcf5ee; --ground-ink: #2a1a12; --ground-muted: #6a5a50; --ground-accent: #b4472b;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;

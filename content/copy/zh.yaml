@@ -31,6 +31,7 @@ common:
     build: [ "Aptuni 如何保护个人上下文隐私", "给 Claude Code 和 Codex 设计插件", "如何维护可复现的科研仓库" ]
   lens_label: 按读者视角阅读
   lenses: { research: 招生, hiring: 招聘, build: 开发者 }
+  lens_note: 下方分区的顺序：
   line_names:
     research: 研究
     industry: 业界
@@ -115,6 +116,8 @@ home:
     h2: 我的经历线路图：研究是主线。
     h2_muted: 每条支线都有自己的页面。
     map_label: 梅睿豪 2023 至 2027 年经历的线路图，每条线代表一个领域
+    hint: 把鼠标移到站点上，看那一站发生了什么；点线路名称，进入对应页面。
+    hint_touch: 点任意一条线路，进入对应页面。
     stats:
       - { value: "4", label: "篇第一作者论文，其中 2 篇已发表" }
       - { value: "2", label: "项授权发明专利，均于 2026 年授权" }

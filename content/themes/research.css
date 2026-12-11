@@ -1,8 +1,12 @@
+/* Home, research, CV, 404. Main 70%: cobalt (base ground). Neutral 25%: paper (.ground-inverse) and
+   the pale-blue lit ground behind UI. Accent 5%: lime, only on cobalt (buttons, pressed states, dots). */
 :root {
-  --p-bg: #111111; --p-surface: #1c1c1c; --p-ink: #f2f2f2; --p-muted: #8f8f8f;
-  --p-accent: #a08672; --p-accent-ink: #111111; --p-action: #a08672; --p-action-ink: #111111;
-  --p-inv-bg: #f2f2f2; --p-inv-surface: #e0e0e0; --p-inv-ink: #111111; --p-inv-muted: #5c5c5c;
-  --p-inv-accent: #a08672; --p-inv-accent-ink: #111111; --p-inv-action: #a08672; --p-inv-action-ink: #111111;
+  --p-bg: #1b48cc; --p-surface: #1740b8; --p-ink: #ffffff; --p-muted: #d3ddfb;
+  --p-accent: #d4ff3a; --p-accent-ink: #10183a; --p-action: #d4ff3a; --p-action-ink: #10183a;
+  --p-inv-bg: #f7f6f2; --p-inv-surface: #ecebe5; --p-inv-ink: #10183a; --p-inv-muted: #586079;
+  --p-inv-accent: #1b48cc; --p-inv-accent-ink: #ffffff; --p-inv-action: #1b48cc; --p-inv-action-ink: #ffffff;
+  --ground-bg: #dce5fb; --ground-surface: #f4f7fe; --ground-ink: #10183a; --ground-muted: #4a5577; --ground-accent: #1b48cc;
+  --fx-tint: #a8d8ff;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;

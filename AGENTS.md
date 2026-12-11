@@ -13,6 +13,7 @@ Ruihao Mei's bilingual (English / Simplified Chinese) personal website: a static
 7. **No GitHub star counts or usage counts.**
 8. **The tool clash-once is never shown or linked.**
 9. **Copy changes that alter meaning go through the owner** before they ship.
+10. **Palettes follow 70/25/5** (main colour, neutral, accent; docs/UPDATE_GUIDE.md section 9). The home page uses the owner's set (Sky Blue, White, Hot Pink); a palette change keeps body text at 7:1 (`node scripts/contrast.mjs`).
 
 ## Commands
 
@@ -28,6 +29,7 @@ Ruihao Mei's bilingual (English / Simplified Chinese) personal website: a static
 | `node ~/.claude/skills/design-taste-frontend/scripts/gate.mjs dist/index.html` | Design gate (owner's machine), after a build. Run one Chrome check at a time. |
 | `node scripts/copy-diff.mjs <base.yaml> <candidate.yaml> [--show]` | Verify writer copy: keys, list lengths, numbers, changed lines. |
 | `node scripts/copy-set.mjs <file.yaml> <fixes.json>` | Apply small fixes by dotted key path, keeping the rest of the file. |
+| `node scripts/contrast.mjs [world]` | Text contrast of every pair in the theme palettes (body 7:1, labels and buttons 4.5:1). |
 
 A build starts by deleting dist/. Do not build while another agent is reading dist/ (gate, check, screenshots).
 
@@ -37,7 +39,7 @@ A build starts by deleting dist/. Do not build while another agent is reading di
 content/site.yaml          name, email, links, lines (the line map), lenses, cv paths, goatcounter, numbers
 content/events.yaml        stations on the line map (date, line, en, zh, when?, href?, news?)
 content/copy/{en,zh}.yaml  all page copy, identical keys
-content/themes/<id>.css    each world's :root palette (design skill start.mjs output)
+content/themes/<id>.css    each world's :root palette on the 70/25/5 rule (home.css: home, CV, 404); docs/UPDATE_GUIDE.md section 9
 src/templates/*.mjs        plain functions returning HTML: lib, layout (head, nav, footer), home,
                            worlds (one function per page), ui, viz (SVG figures), linemap
 src/fx/*.ts                interactions, bundled by esbuild into dist/js/site.js
@@ -56,7 +58,7 @@ Pages (PAGES in scripts/build.mjs): `/`, `/research/`, `/industry/`, `/open-sour
 ## Workflow
 
 1. Branch from `main`.
-2. Make the change. Most updates touch only content/; recipes are in `docs/UPDATE_GUIDE.md`.
+2. Make the change. Most updates touch only content/; recipes are in `docs/UPDATE_GUIDE.md` (a new branch: section 4; palettes: section 9; routine maintenance: section 10).
 3. `npm run check` passes; look at the pages with `npm run dev`. After layout or style changes, also run the design gate.
 4. Open a PR and merge it to `main`. GitHub Actions (`.github/workflows/deploy.yml`) builds, runs check.mjs and deploys.
 5. Tag each release `vYYYY.MM.DD` (for example `git tag v2026.12.10 && git push origin v2026.12.10`).

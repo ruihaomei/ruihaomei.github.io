@@ -51,7 +51,7 @@ export function initInterference(host: HTMLElement) {
   const U = (n: string) => gl.getUniformLocation(pr, n);
   const cs = getComputedStyle(document.documentElement);
   gl.uniform3fv(U('ground'), hex(cs.getPropertyValue('--p-bg') || '#111111'));
-  gl.uniform3fv(U('tint'), hex(cs.getPropertyValue('--p-accent') || '#a08672'));
+  gl.uniform3fv(U('tint'), hex(cs.getPropertyValue('--fx-tint').trim() || cs.getPropertyValue('--p-accent') || '#a08672'));
   host.classList.add('is-live');
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;

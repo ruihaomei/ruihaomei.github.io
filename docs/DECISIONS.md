@@ -53,3 +53,12 @@ Why: a dedicated writer gives one consistent voice in English and natural Chines
 ### 2026-12-10 · Generated images and fonts committed; dist/ built in CI
 Decision: `public/img/` and `public/fonts/` are committed; `dist/` is gitignored and built by GitHub Actions on every push to `main`.
 Why: the deploy needs no network fetches or image processing, and what is served always comes from a clean build that passed `scripts/check.mjs`.
+
+### 2026-12-11 · Palettes on the 70/25/5 rule
+The owner asked for a main colour that is not black: bright, colourful, still clear. Each world now has a main colour (70%), a shared white/paper neutral (25%) and one accent (5%); the main colour matches the world's line. The home page uses the owner's own set: Sky Blue, White, Hot Pink. Sky Blue fails body contrast with both white and navy text, so text sits on a light sky of the same hue and the pure colour draws the main line, the hero glow and figures. Research keeps cobalt with lime; Aptuni keeps its brand colours. The lens world is the one dark page (darkroom cherry) because photographs read best on it.
+
+### 2026-12-11 · Email buttons copy the address
+A bare `mailto:` did nothing for readers without a mail app. Every mailto click now copies the address and shows it in a card with an "Open mail app" link (`src/fx/email.ts`); without script the plain link still works.
+
+### 2026-12-11 · The reader lens shows what it changed
+The lens buttons reordered sections below the fold, so a click looked like nothing. A note under the buttons now names the new order, and the line map lights the lens's first two lines for 1.8 s. A hint under the map tells readers to hover stations and click line names.

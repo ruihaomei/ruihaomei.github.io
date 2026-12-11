@@ -32,18 +32,23 @@ export function home(ctx) {
   </div></div>
 </section>`;
 
-  const lensControl = `<div class="lens" role="group" aria-labelledby="lens-label" data-lens-control data-orders='${JSON.stringify(Object.fromEntries(Object.entries(site.lenses).map(([k, v]) => [k, v.order])))}'>
+  const lname = t.common.line_names;
+  const firstOrder = site.lenses.research.order;
+  const lensControl = `<div class="lens" role="group" aria-labelledby="lens-label" data-lens-control data-orders='${JSON.stringify(Object.fromEntries(Object.entries(site.lenses).map(([k, v]) => [k, v.order])))}' data-names='${esc(JSON.stringify(lname))}'>
         <span class="t-label lens__label" id="lens-label">${esc(t.common.lens_label)}</span>
         ${Object.entries(t.common.lenses).map(([id, label], i) => `<button class="lens__opt" type="button" data-lens="${id}" aria-pressed="${i === 0}">${esc(label)}</button>`).join('')}
-      </div>`;
+      </div>
+      <p class="lens__note t-small" data-lens-note aria-live="polite">${esc(t.common.lens_note)} <span class="lens__order">${firstOrder.map((id) => `<a href="#${id}" style="--lc:var(--line-${id})">${esc(lname[id])}</a>`).join('<span aria-hidden="true">→</span>')}</span></p>`;
+  const lineVars = site.lines.map((l) => `--line-${l.id}:${l.colour}`).join(';');
 
-  const lines = `<section class="section" id="lines" aria-labelledby="lines-h">
+  const lines = `<section class="section ground-surface" id="lines" aria-labelledby="lines-h" style="${lineVars}">
   <div class="wrap">
     <div class="grid head2">
       <div class="span-6"><h2 id="lines-h">${esc(h.lines.h2)} <span class="muted">${esc(h.lines.h2_muted)}</span></h2></div>
       <div class="span-6 start-7">${lensControl}</div>
     </div>
     ${lineMap({ site, events, t, lang })}
+    <p class="lm-hint t-small"><span class="lm-hint__mouse">${esc(h.lines.hint)}</span><span class="lm-hint__touch">${esc(h.lines.hint_touch)}</span></p>
     <div class="grid figs" data-moment="counter-rolls">
       ${h.lines.stats.map((s) => `<div class="span-3"><p class="t-stat">${esc(s.value)}</p><p class="t-small muted">${esc(s.label)}</p></div>`).join('\n      ')}
     </div>
@@ -145,7 +150,7 @@ export function home(ctx) {
   </div>
 </section>`;
 
-  const honours = `<section class="section" id="honours" aria-labelledby="honours-h">
+  const honours = `<section class="section ground-surface" id="honours" aria-labelledby="honours-h">
   <div class="wrap">
     <div class="section-head"><h2 id="honours-h">${esc(h.honours.h2)}</h2></div>
     <div class="grid">

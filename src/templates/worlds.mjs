@@ -51,7 +51,7 @@ export function research({ site, t, lang, imgs, events }) {
 </section>`;
 
   const e = w.earlier;
-  const earlier = `<section class="section" id="earlier" aria-labelledby="earlier-h">
+  const earlier = `<section class="section ground-inverse" id="earlier" aria-labelledby="earlier-h">
   <div class="wrap">
     <div class="section-head"><h2 id="earlier-h">${esc(e.h2)}</h2></div>
     <div class="grid">
@@ -63,7 +63,7 @@ export function research({ site, t, lang, imgs, events }) {
 
   const g = w.outputs.groups;
   const group = (gr) => `<div class="out-group"><h3>${esc(gr.name)}</h3><ul class="rows">${gr.rows.map((r) => `<li><span class="rows__name">${esc(r.name)}</span><p>${esc(r.detail)}</p>${r.href ? `<span class="rows__value">${linkOut(site, r.href, r.link)}</span>` : ''}</li>`).join('')}</ul></div>`;
-  const outputs = `<section class="section g2" id="outputs" aria-labelledby="outputs-h">
+  const outputs = `<section class="section g2 ground-inverse" id="outputs" aria-labelledby="outputs-h">
   <div class="wrap">
     <div class="group"><div class="section-head"><h2 id="outputs-h">${esc(w.outputs.h2)}</h2></div>${group(g[0])}${group(g[1])}</div>
     <div class="group"><div class="grid grid--top"><div class="span-6">${group(g[2])}</div><figure class="span-6 start-7 out-fig">${img(imgs, 'fig-lunar-cone', w.outputs.fig_alt, { sizes: '(max-width: 639px) 100vw, 44vw' })}</figure></div></div>
@@ -110,7 +110,7 @@ export function industry({ site, t, lang }) {
   </div>
 </section>`;
   const c = w.chery;
-  const chery = `<section class="section" id="chery" aria-labelledby="chery-h">
+  const chery = `<section class="section ground-inverse" id="chery" aria-labelledby="chery-h">
   <div class="wrap stack-6">
     <div class="section-head section-head--split"><h2 id="chery-h">${esc(c.h2)}</h2><p>${esc(c.p)}</p></div>
     <div class="grid">
@@ -131,12 +131,12 @@ export function industry({ site, t, lang }) {
 
 function routerDiagram(r) {
   const box = (x, y, w, h, s, cls = 'viz-box') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" class="${cls}"/><text x="${x + w / 2}" y="${y + h / 2 + 5}" class="viz-s" text-anchor="middle">${esc(s)}</text>`;
-  return `<svg class="viz viz--wide" viewBox="0 0 560 320" role="img" aria-label="${esc(`${r.a}, ${r.b}, ${r.c} → ${r.title} → ${r.d}`)}">
-    ${box(20, 40, 160, 52, r.a)}${box(20, 134, 160, 52, r.b)}${box(20, 228, 160, 52, r.c)}
-    <path class="viz-line viz-pulse" fill="none" d="M180 66 H230 V160 H270 M180 160 H270 M180 254 H230 V160"/>
-    ${box(270, 132, 130, 56, r.title, 'viz-box viz-box--acc')}
-    <path class="viz-line viz-pulse" fill="none" d="M400 160 H436"/>
-    ${box(436, 132, 110, 56, r.d)}
+  return `<svg class="viz viz--wide" viewBox="0 0 600 320" role="img" aria-label="${esc(`${r.a}, ${r.b}, ${r.c} → ${r.title} → ${r.d}`)}">
+    ${box(10, 40, 160, 52, r.a)}${box(10, 134, 160, 52, r.b)}${box(10, 228, 160, 52, r.c)}
+    <path class="viz-line viz-pulse" fill="none" d="M170 66 H202 V160 H232 M170 160 H232 M170 254 H202 V160"/>
+    ${box(232, 132, 150, 56, r.title, 'viz-box viz-box--acc')}
+    <path class="viz-line viz-pulse" fill="none" d="M382 160 H410"/>
+    ${box(410, 132, 180, 56, r.d)}
   </svg>`;
 }
 
@@ -156,7 +156,7 @@ export function tools({ site, t, lang, imgs }) {
   </div></div>
 </section>`;
   const v = w.vibeswitch;
-  const vibe = `<section class="section" id="vibeswitch" aria-labelledby="vibe-h">
+  const vibe = `<section class="section ground-surface" id="vibeswitch" aria-labelledby="vibe-h">
   <div class="wrap"><div class="grid grid--top fill">
     <div class="span-5 stack-4"><h2 id="vibe-h">${esc(v.h2)}</h2><p>${esc(v.p)}</p><p class="more">${linkOut(site, 'vibeswitch_site', v.links.site)}</p><p class="more">${linkOut(site, 'vibeswitch_pr', v.links.pr)}</p></div>
     <a class="span-6 start-7 frame frame--photo frame--link" href="${site.links.vibeswitch}" target="_blank" rel="noopener noreferrer">${img(imgs, 'shot-vibeswitch', v.alt, { sizes: '(max-width: 639px) 100vw, 44vw' })}</a>
@@ -203,7 +203,7 @@ export function aptuni({ site, t, lang, imgs }) {
     </div>
   </div></div>
 </section>`;
-  const why = `<section class="section" id="why" aria-labelledby="why-h">
+  const why = `<section class="section ground-inverse" id="why" aria-labelledby="why-h">
   <div class="wrap"><div class="grid grid--top fill">
     <div class="span-5 stack-4"><h2 id="why-h">${esc(w.why.h2)}</h2><p>${esc(w.why.p)}</p></div>
     <div class="span-6 start-7 panel panel--stage">${viz.moduleGraph(w.why.graph)}</div>
@@ -248,7 +248,7 @@ export function lens({ site, t, lang, imgs }) {
   </div>
 </section>`;
   const f = w.film;
-  const film = `<section class="section" id="film" aria-labelledby="film-h">
+  const film = `<section class="section ground-inverse" id="film" aria-labelledby="film-h">
   <div class="wrap"><div class="grid grid--top fill">
     <div class="span-5 stack-4"><h2 id="film-h">${esc(f.h2)}</h2><p>${esc(f.p)}</p><p class="more">${linkOut(site, 'her_vengeance', f.link)}</p></div>
     <a class="span-6 start-7 frame frame--photo frame--link" href="${site.links.her_vengeance}" target="_blank" rel="noopener noreferrer">${img(imgs, 'shot-hervengeance', f.alt, { sizes: '(max-width: 639px) 100vw, 44vw' })}</a>
@@ -278,7 +278,7 @@ export function people({ site, t, lang }) {
 </section>`;
   const r = w.reform;
   const steps = r.new.map((x, i) => `<li><span class="cycle__n">${i + 1}</span><span>${esc(x)}</span></li>`).join('');
-  const reform = `<section class="section" id="reform" aria-labelledby="reform-h">
+  const reform = `<section class="section ground-inverse" id="reform" aria-labelledby="reform-h">
   <div class="wrap"><div class="grid grid--top fill">
     <div class="span-5 stack-4"><h2 id="reform-h">${esc(r.h2)}</h2><p>${esc(r.p)}</p></div>
     <div class="span-6 start-7 panel panel--stage"><ol class="cycle">${steps}</ol></div>
