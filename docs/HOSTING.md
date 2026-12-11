@@ -21,7 +21,7 @@ Two assumptions the host must meet:
 
 ## Chinese entrance: Oray Drop
 
-- The Drop resource currently serves `https://wiiygd.gicp.fun/` in Chinese. Its English homepage is `/en/index.html`. Use the root subdomain for sharing. The short URL under `gicp.fun/s/` does not resolve root-relative assets.
+- Share `https://ruihaomei.gicp.fun/` as the Chinese-first entrance. Its English homepage is `/en/index.html`. The assigned fallback subdomain is `https://wiiygd.gicp.fun/`. The short URL under `gicp.fun/s/` does not resolve root-relative assets.
 - After GitHub Pages deploys from `main`, the workflow checks the site and runs `npm run deploy:drop`. It packages a copy of `dist/` with a Chinese homepage and explicit `index.html` links, then updates the existing Drop resource in place. The shared source stays in the GitHub repo. The Drop volume and request limits depend on the account's plan.
 - One-time CI setup: add a file-hosting API key as the repository secret `ORAY_DROP_API_KEY` and rerun **Deploy to GitHub Pages** on `main`. If the secret is absent, the Drop job reports that it skipped the update. Keep the key out of the repository and deployment artifacts.
 - For a local update, run `npm run check` and then `npm run deploy:drop` with `ORAY_DROP_API_KEY` supplied securely in the environment. To create a ZIP without publishing, run `npm run deploy:drop -- --prepare-only` after the check. Keep the same Drop resource to preserve its links and any custom prefix.
